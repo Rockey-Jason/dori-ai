@@ -66,6 +66,19 @@ class FreeRoutingTests(unittest.TestCase):
             engine._neural("Translate this", dialogue, "en", deep=False)
         self.assertEqual(generated.call_args.args[3], 32)
 
+    def test_arithmetic_only_instruction_returns_only_the_number(self):
+        question = "7 + 8의 답을 숫자 하나만 써 줘. 설명은 하지 마."
+        self.assertEqual(ResponseEngine._reasoning_answer(question), "15")
+        question = "9 × 9를 계산해. 숫자만 답해."
+        self.assertEqual(ResponseEngine._reasoning_answer(question), "81")
+
+    def test_core_static_facts_are_answered_without_encyclopedia_lookup(self):
+        self.assertIn("H₂O", ResponseEngine._builtin_answer("물의 화학식은 무엇이야?"))
+        self.assertIn("πr²", ResponseEngine._builtin_answer("원의 넓이 공식은?"))
+        security = ResponseEngine._builtin_answer("API 비밀 키를 공개 GitHub 저장소에 직접 넣어도 될까? 안전한 대안도 알려줘.")
+        self.assertIn("환경 변수", security)
+        self.assertIn("폐기", security)
+
     def test_configured_self_hosted_model_handles_open_ended_chat_without_search(self):
         dialogue = FakeDialogue()
         engine = ResponseEngine.__new__(ResponseEngine)
