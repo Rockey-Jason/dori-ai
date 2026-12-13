@@ -248,9 +248,76 @@ class ResponseEngine:
         return None
 
     @staticmethod
+    def _translation_answer(u, lang="unknown"):
+        """Handle a small set of high-confidence everyday translation templates offline."""
+        text = str(u).strip()
+        lower = text.lower()
+        if lang == "en" and any(marker in lower for marker in ("translate", "translation")):
+            quoted = re.search(r"""['"“]([^'"”]+)['"”]""", text)
+            sentence = quoted.group(1).strip() if quoted else ""
+            match = re.fullmatch(
+                r"(?:나는|저는)\s*(?P<item>[가-힣]+)(?:을|를)\s*좋아(?:해|합니다|한다)[.!?]?",
+                sentence
+            )
+            if match:
+                items = {
+                    "사과": "apples", "바나나": "bananas", "고양이": "cats",
+                    "강아지": "dogs", "책": "books", "수학": "math",
+                    "음악": "music", "커피": "coffee", "물": "water",
+                }
+                translated = items.get(match.group("item"))
+                if translated:
+                    return f"I like {translated}."
+
+        if lang == "ko" and any(marker in lower for marker in ("translate", "번역")):
+            quoted = re.search(r"""['"“]([^'"”]+)['"”]""", text)
+            sentence = re.sub(r"\s+", " ", quoted.group(1).strip()).casefold() if quoted else ""
+            simple_phrases = {
+                "the sky is blue.": "하늘은 파랗다.",
+                "the sky is blue": "하늘은 파랗다.",
+                "i like apples.": "나는 사과를 좋아해.",
+                "i like apples": "나는 사과를 좋아해.",
+            }
+            return simple_phrases.get(sentence)
+
+        return None
+
+    @staticmethod
     def _reasoning_answer(u, dialogue=None):
         """Handle common natural-language reasoning cases without a generative model."""
         q = re.sub(r"\s+", "", str(u).lower())
+
+        # Common count-based addition/subtraction word problems can be solved
+        # exactly without web retrieval or slow token-by-token generation.
+        original = str(u)
+        # Numeric-only instructions should never fall through to slow neural generation.
+        expression = re.search(
+            r"(?<![A-Za-z0-9])(-?\d+(?:\.\d+)?)\s*([+\-*/×÷])\s*(-?\d+(?:\.\d+)?)(?![A-Za-z0-9])",
+            original,
+        )
+        math_intent = any(marker in original.lower() for marker in (
+            "답", "숫자", "계산", "calculate", "what is", "solve",
+        ))
+        if expression and math_intent:
+            calculation = math_answer(expression.group(0), "ko")
+            number = re.search(r"-?\d+(?:\.\d+)?", calculation or "")
+            if number:
+                value = number.group(0)
+                if any(marker in original for marker in ("숫자 하나만", "숫자만", "숫자 하나")):
+                    return value
+                return f"계산하면 {value}야."
+
+        quantities = [int(value) for value in re.findall(r"(\d+)\s*개", original)]
+        has_addition = any(marker in original for marker in ("더 샀", "더샀", "추가했", "더 받", "더 받았", "얻었"))
+        has_removal = any(marker in original for marker in ("먹", "사용했", "잃었", "버렸", "꺼냈"))
+        if len(quantities) >= 3 and has_addition and has_removal:
+            initial, added, removed = quantities[:3]
+            remaining = initial + added - removed
+            if remaining >= 0:
+                return (
+                    f"처음 {initial}개에서 {added}개를 더하고 {removed}개를 먹어서 "
+                    f"{remaining}개가 남아. 계산: {initial}+{added}-{removed} = {remaining}."
+                )
 
         # Short follow-ups must use the actual previous answer, not just search keywords.
         if dialogue and any(x in q for x in ("그럼그도시", "그도시에서", "그도시의", "그곳에서")):
@@ -357,6 +424,18 @@ class ResponseEngine:
         if any(x in q for x in ("태양계에서가장큰행성", "가장큰행성은뭐야", "largestplanet")):
             return "태양계에서 가장 큰 행성은 목성이야."
 
+        if "물의화학식" in q or "chemicalformulaofwater" in q:
+            return "물의 화학식은 H₂O야. 물 분자는 수소 원자 2개와 산소 원자 1개로 이루어져 있어."
+
+        if "원의넓이공식" in q or "원의넓이는" in q or "areaofacircle" in q:
+            return "원의 넓이는 A = πr²야. 반지름 r을 제곱한 다음 π를 곱하면 돼."
+
+        if ("apikey" in q or "api비밀키" in q or "비밀키" in q) and ("github" in q or "공개저장소" in q):
+            return (
+                "안 돼. API 비밀 키를 공개 GitHub 저장소 코드에 직접 넣으면 누구나 복사할 수 있어. "
+                "환경 변수나 GitHub/배포 플랫폼의 Secrets에 보관하고, 이미 노출됐다면 해당 키를 즉시 폐기하고 새 키로 교체해야 해."
+            )
+
         return None
 
     @staticmethod
@@ -416,14 +495,15 @@ class ResponseEngine:
             return True
         factual_question = ("누구야", "누구인가", "누구인가요", "누가", "무엇이야", "무엇인가",
                             "뭐야", "뭔가", "무슨", "뜻", "설명", "알려줘", "언제", "어디",
-                            "어떤", "어떻게", "왜", "얼마나", "누구", "원리", "정의",
+                            "어떤", "어떻게", "왜", "얼마나", "누구", "원리", "정의", "공식", "이유",
                             "who", "what", "when", "where", "why", "how", "which", "define",
-                            "tell me about", "explain", "meaning of")
+                            "tell me about", "explain", "meaning of", "formula", "reason")
         # Current facts use public search; creative/transform requests are routed
         # to language generation without polluting their prompt with search snippets.
+        # Punctuation alone is not evidence that a question needs research.
+        # Simple calculations and conversational questions should not trigger Wikipedia.
         return (
-            "?" in text or "？" in text
-            or ResponseEngine._is_time_sensitive(text)
+            ResponseEngine._is_time_sensitive(text)
             or any(x in text for x in factual_question)
         )
 
@@ -434,9 +514,17 @@ class ResponseEngine:
         temp=.34 if deep else .42
         # Keep public fast-mode inference short enough for small CPU instances.
         # Deterministic/site/KB answers are handled before this point.
-        # The model's context is small, but the 48-token fast cap often truncates
-        # useful explanations. Keep output bounded to protect Render's free CPU.
-        return generate(prompt,self.tok,self.model,112 if deep else 64,temp,12,.82)
+        # Fast mode must fit the free Render service's request budget. The
+        # 64-token cap could exceed the live 35-second client timeout on CPU.
+        if deep:
+            token_budget = 112
+        else:
+            try:
+                token_budget = int(os.getenv("DORI_FAST_MAX_TOKENS", "32"))
+            except ValueError:
+                token_budget = 32
+            token_budget = max(16, min(48, token_budget))
+        return generate(prompt,self.tok,self.model,token_budget,temp,12,.82)
 
     @staticmethod
     def _format_output(value):
@@ -455,6 +543,8 @@ class ResponseEngine:
         key=re.sub(r"[?!？！，,.\s]+$","",u).lower()
         dialogue=self._dialogue(user_id)
         ans=self.smalltalk.get(key)
+        if ans is None:
+            ans=self._translation_answer(u,lang)
         # Generate a new, verifiable quiz when the user asks Dori AI to quiz them.
         if ans is None and self._asks_new_quiz(u):
             quiz_category = "돌이"

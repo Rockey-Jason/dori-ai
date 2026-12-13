@@ -43,6 +43,42 @@ class FreeRoutingTests(unittest.TestCase):
         self.assertTrue(ResponseEngine._is_time_sensitive("오늘 원달러 환율"))
         self.assertFalse(ResponseEngine._is_time_sensitive("피타고라스 정리 설명해줘"))
 
+    def test_question_mark_alone_does_not_trigger_web_search_for_word_problem(self):
+        question = "사과가 3개 있었고 2개를 더 샀어. 그다음 1개를 먹었다면 몇 개가 남아? 계산도 간단히 보여 줘."
+        self.assertFalse(ResponseEngine._needs_web(question))
+        answer = ResponseEngine._reasoning_answer(question)
+        self.assertIn("3+2-1", answer)
+        self.assertIn("1개를 먹어서", answer)
+        self.assertIn("4개가 남아", answer)
+
+    def test_common_korean_to_english_translation_uses_offline_template(self):
+        question = "Translate this Korean sentence into English. Output a natural translation: '나는 사과를 좋아해.'"
+        self.assertFalse(ResponseEngine._needs_web(question))
+        self.assertEqual(ResponseEngine._translation_answer(question, "en"), "I like apples.")
+
+    def test_fast_transformer_generation_has_bounded_token_budget(self):
+        from types import SimpleNamespace
+        engine = ResponseEngine.__new__(ResponseEngine)
+        engine.tok = object()
+        engine.model = object()
+        dialogue = SimpleNamespace(build_prompt=lambda _user: "prompt")
+        with patch("dori_ai.response_engine.generate", return_value="ok") as generated:
+            engine._neural("Translate this", dialogue, "en", deep=False)
+        self.assertEqual(generated.call_args.args[3], 32)
+
+    def test_arithmetic_only_instruction_returns_only_the_number(self):
+        question = "7 + 8의 답을 숫자 하나만 써 줘. 설명은 하지 마."
+        self.assertEqual(ResponseEngine._reasoning_answer(question), "15")
+        question = "9 × 9를 계산해. 숫자만 답해."
+        self.assertEqual(ResponseEngine._reasoning_answer(question), "81")
+
+    def test_core_static_facts_are_answered_without_encyclopedia_lookup(self):
+        self.assertIn("H₂O", ResponseEngine._builtin_answer("물의 화학식은 무엇이야?"))
+        self.assertIn("πr²", ResponseEngine._builtin_answer("원의 넓이 공식은?"))
+        security = ResponseEngine._builtin_answer("API 비밀 키를 공개 GitHub 저장소에 직접 넣어도 될까? 안전한 대안도 알려줘.")
+        self.assertIn("환경 변수", security)
+        self.assertIn("폐기", security)
+
     def test_configured_self_hosted_model_handles_open_ended_chat_without_search(self):
         dialogue = FakeDialogue()
         engine = ResponseEngine.__new__(ResponseEngine)
