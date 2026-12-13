@@ -8,6 +8,9 @@ on:
     paths:
       - ".github/workflows/live-response-evaluation.yml"
       - "dori_ai/response_engine.py"
+      - "dori_server.py"
+      - "scripts/evaluate_live.py"
+      - "tests/test_live_evaluation.py"
 
 permissions:
   contents: read
@@ -19,7 +22,7 @@ concurrency:
 jobs:
   evaluate-live-service:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -37,6 +40,9 @@ jobs:
         run: |
           python scripts/evaluate_live.py \
             --base-url https://dori-ai-u3kf.onrender.com \
+            --expected-commit "$GITHUB_SHA" \
+            --deployment-wait-timeout 540 \
+            --deployment-poll-interval 5 \
             --limit 8 \
             --timeout 35 \
             --report runtime/live_response_quality_report.json
