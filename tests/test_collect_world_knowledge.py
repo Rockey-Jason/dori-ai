@@ -20,6 +20,8 @@ class CollectWorldKnowledgeTests(unittest.TestCase):
                 shard1.write_text("b" * 64, encoding="utf-8")
                 shard2 = Path(folder) / "world_wikipedia_0002.jsonl"
                 self.assertEqual(collector._current_output_path(), shard2)
+                shard2.write_text("c", encoding="utf-8")
+                self.assertEqual(collector._current_output_path(), shard2)
                 self.assertEqual(
                     [p.name for p in collector._corpus_paths()],
                     ["world_wikipedia.jsonl", "world_wikipedia_0001.jsonl", "world_wikipedia_0002.jsonl"],
