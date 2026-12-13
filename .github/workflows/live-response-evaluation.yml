@@ -1,8 +1,12 @@
 name: Dori AI Live Response Quality Benchmark
 
 on:
-  # Manual only: this diagnostic sends requests to the memory-limited free service.
+  # Manual runs remain available. A workflow-only change on main triggers a one-time release smoke check.
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/live-response-evaluation.yml"
 
 permissions:
   contents: read
