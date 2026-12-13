@@ -290,6 +290,23 @@ class ResponseEngine:
         # Common count-based addition/subtraction word problems can be solved
         # exactly without web retrieval or slow token-by-token generation.
         original = str(u)
+        # Numeric-only instructions should never fall through to slow neural generation.
+        expression = re.search(
+            r"(?<![A-Za-z0-9])(-?\d+(?:\.\d+)?)\s*([+\-*/×÷])\s*(-?\d+(?:\.\d+)?)(?![A-Za-z0-9])",
+            original,
+        )
+        math_intent = any(marker in original.lower() for marker in (
+            "답", "숫자", "계산", "calculate", "what is", "solve",
+        ))
+        if expression and math_intent:
+            calculation = math_answer(expression.group(0), "ko")
+            number = re.search(r"-?\d+(?:\.\d+)?", calculation or "")
+            if number:
+                value = number.group(0)
+                if any(marker in original for marker in ("숫자 하나만", "숫자만", "숫자 하나")):
+                    return value
+                return f"계산하면 {value}야."
+
         quantities = [int(value) for value in re.findall(r"(\d+)\s*개", original)]
         has_addition = any(marker in original for marker in ("더 샀", "더샀", "추가했", "더 받", "더 받았", "얻었"))
         has_removal = any(marker in original for marker in ("먹", "사용했", "잃었", "버렸", "꺼냈"))
@@ -407,6 +424,18 @@ class ResponseEngine:
         if any(x in q for x in ("태양계에서가장큰행성", "가장큰행성은뭐야", "largestplanet")):
             return "태양계에서 가장 큰 행성은 목성이야."
 
+        if "물의화학식" in q or "chemicalformulaofwater" in q:
+            return "물의 화학식은 H₂O야. 물 분자는 수소 원자 2개와 산소 원자 1개로 이루어져 있어."
+
+        if "원의넓이공식" in q or "원의넓이는" in q or "areaofacircle" in q:
+            return "원의 넓이는 A = πr²야. 반지름 r을 제곱한 다음 π를 곱하면 돼."
+
+        if ("apikey" in q or "api비밀키" in q or "비밀키" in q) and ("github" in q or "공개저장소" in q):
+            return (
+                "안 돼. API 비밀 키를 공개 GitHub 저장소 코드에 직접 넣으면 누구나 복사할 수 있어. "
+                "환경 변수나 GitHub/배포 플랫폼의 Secrets에 보관하고, 이미 노출됐다면 해당 키를 즉시 폐기하고 새 키로 교체해야 해."
+            )
+
         return None
 
     @staticmethod
@@ -466,9 +495,9 @@ class ResponseEngine:
             return True
         factual_question = ("누구야", "누구인가", "누구인가요", "누가", "무엇이야", "무엇인가",
                             "뭐야", "뭔가", "무슨", "뜻", "설명", "알려줘", "언제", "어디",
-                            "어떤", "어떻게", "왜", "얼마나", "누구", "원리", "정의",
+                            "어떤", "어떻게", "왜", "얼마나", "누구", "원리", "정의", "공식", "이유",
                             "who", "what", "when", "where", "why", "how", "which", "define",
-                            "tell me about", "explain", "meaning of")
+                            "tell me about", "explain", "meaning of", "formula", "reason")
         # Current facts use public search; creative/transform requests are routed
         # to language generation without polluting their prompt with search snippets.
         # Punctuation alone is not evidence that a question needs research.
