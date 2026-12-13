@@ -11,6 +11,7 @@ on:
       - "tests/**"
       - "generate_final.py"
       - "requirements.txt"
+      - ".python-version"
       - ".github/workflows/test-dori-ai.yml"
       - ".github/workflows/train-dori-ai.yml"
 
