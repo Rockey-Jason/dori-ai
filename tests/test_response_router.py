@@ -43,6 +43,29 @@ class FreeRoutingTests(unittest.TestCase):
         self.assertTrue(ResponseEngine._is_time_sensitive("오늘 원달러 환율"))
         self.assertFalse(ResponseEngine._is_time_sensitive("피타고라스 정리 설명해줘"))
 
+    def test_question_mark_alone_does_not_trigger_web_search_for_word_problem(self):
+        question = "사과가 3개 있었고 2개를 더 샀어. 그다음 1개를 먹었다면 몇 개가 남아? 계산도 간단히 보여 줘."
+        self.assertFalse(ResponseEngine._needs_web(question))
+        answer = ResponseEngine._reasoning_answer(question)
+        self.assertIn("3+2-1", answer)
+        self.assertIn("1개를 먹어서", answer)
+        self.assertIn("4개가 남아", answer)
+
+    def test_common_korean_to_english_translation_uses_offline_template(self):
+        question = "Translate this Korean sentence into English. Output a natural translation: '나는 사과를 좋아해.'"
+        self.assertFalse(ResponseEngine._needs_web(question))
+        self.assertEqual(ResponseEngine._translation_answer(question, "en"), "I like apples.")
+
+    def test_fast_transformer_generation_has_bounded_token_budget(self):
+        from types import SimpleNamespace
+        engine = ResponseEngine.__new__(ResponseEngine)
+        engine.tok = object()
+        engine.model = object()
+        dialogue = SimpleNamespace(build_prompt=lambda _user: "prompt")
+        with patch("dori_ai.response_engine.generate", return_value="ok") as generated:
+            engine._neural("Translate this", dialogue, "en", deep=False)
+        self.assertEqual(generated.call_args.args[3], 32)
+
     def test_configured_self_hosted_model_handles_open_ended_chat_without_search(self):
         dialogue = FakeDialogue()
         engine = ResponseEngine.__new__(ResponseEngine)
