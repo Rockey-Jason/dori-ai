@@ -245,6 +245,9 @@ class H(BaseHTTPRequestHandler):
                 "status": "ok",
                 "service": "dori-ai",
                 "version": "3.3.0-conversation-memory",
+                # Render supplies this safe deployment identifier at runtime.
+                # It lets release checks verify they are testing the intended commit.
+                "git_commit": os.getenv("RENDER_GIT_COMMIT") or None,
                 # Safe capability diagnostics only; never expose provider URLs or tokens.
                 "generation_backend": "owner_hosted_pretrained_model" if configured_model else "small_from_scratch_transformer",
                 "pretrained_model": configured_model,
