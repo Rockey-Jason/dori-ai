@@ -40,6 +40,60 @@ SAMPLE_CATEGORY_ORDER = [
 ]
 
 
+def health_commit(base_url, timeout=10):
+    """Return the source commit currently served by the public health endpoint."""
+    request = urllib.request.Request(
+        base_url.rstrip("/") + "/health",
+        headers={"Accept": "application/json"},
+        method="GET",
+    )
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        data = json.loads(response.read().decode("utf-8"))
+    if data.get("status") != "ok":
+        raise ValueError("Health endpoint did not report status=ok")
+    return str(data.get("git_commit") or "").strip()
+
+
+def wait_for_deployed_commit(base_url, expected_commit, timeout, poll_interval=5):
+    """Do not send benchmark prompts until the live service serves the expected SHA."""
+    expected = str(expected_commit or "").strip()
+    if not expected:
+        raise ValueError("--expected-commit is required for a deployment-gated live evaluation")
+    deadline = time.monotonic() + max(0.0, float(timeout))
+    last_observed = None
+    last_error = None
+
+    while True:
+        try:
+            observed = health_commit(base_url, timeout=min(10.0, max(2.0, float(poll_interval) + 2.0)))
+            last_observed = observed or None
+            last_error = None
+            if observed == expected:
+                print(json.dumps({
+                    "deployment_gate": "matched",
+                    "expected_commit": expected,
+                    "served_commit": observed,
+                }), flush=True)
+                return observed
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError) as exc:
+            last_error = f"{type(exc).__name__}: {exc}"
+
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise TimeoutError(
+                "Live service did not report expected commit "
+                f"{expected}; last_observed={last_observed!r}; last_error={last_error!r}"
+            )
+        print(json.dumps({
+            "deployment_gate": "waiting",
+            "expected_commit": expected,
+            "served_commit": last_observed,
+            "last_error": last_error,
+            "remaining_seconds": round(remaining, 1),
+        }), flush=True)
+        time.sleep(min(max(0.5, float(poll_interval)), remaining))
+
+
 def request_answer(base_url, question, timeout):
     payload = json.dumps({"text": question, "stream": False}, ensure_ascii=False).encode("utf-8")
     request = urllib.request.Request(
@@ -109,6 +163,12 @@ def empty_summary():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="https://dori-ai-u3kf.onrender.com")
+    parser.add_argument("--expected-commit", required=True,
+                        help="Only evaluate after /health reports this exact deployed Git SHA")
+    parser.add_argument("--deployment-wait-timeout", type=float, default=540,
+                        help="Maximum seconds to wait for Render to serve the expected SHA")
+    parser.add_argument("--deployment-poll-interval", type=float, default=5,
+                        help="Seconds between deployment readiness checks")
     parser.add_argument("--dataset", action="append", help="JSONL dataset path; may be supplied more than once")
     parser.add_argument("--timeout", type=float, default=35,
                         help="Per-request timeout; allow a free service time to wake from idle")
@@ -123,10 +183,23 @@ def main():
 
     if args.timeout <= 0:
         parser.error("--timeout must be positive")
+    if args.deployment_wait_timeout < 0:
+        parser.error("--deployment-wait-timeout cannot be negative")
+    if args.deployment_poll_interval <= 0:
+        parser.error("--deployment-poll-interval must be positive")
     if args.limit < 0:
         parser.error("--limit cannot be negative")
     if args.min_quality_score is not None and not 0 <= args.min_quality_score <= 1:
         parser.error("--min-quality-score must be between 0 and 1")
+
+    # Guard the live benchmark against deploying the wrong revision. This
+    # runs before loading evaluation data or sending any /chat requests.
+    deployed_commit = wait_for_deployed_commit(
+        args.base_url,
+        args.expected_commit,
+        args.deployment_wait_timeout,
+        args.deployment_poll_interval,
+    )
 
     datasets = [Path(x) for x in args.dataset] if args.dataset else DEFAULT_DATASETS
     rows = read_rows(datasets)
@@ -186,6 +259,8 @@ def main():
 
     report = {
         "base_url": args.base_url,
+        "expected_commit": args.expected_commit,
+        "served_commit": deployed_commit,
         "dataset_files": [str(Path(p)) for p in datasets],
         "evaluation_kind": "end_to_end_live_service",
         "sampling": {
