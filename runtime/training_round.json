@@ -2,10 +2,10 @@
   "round": 250,
   "target_rounds": 1200,
   "target_rounds_per_dataset": 1200,
-  "cumulative_round": 1450,
-  "source_fingerprint": "e1a2428357ea075abb99e694786e9b91cb1fc814cd76aebc8f7e97f5cd0fba69",
-  "cycle_started_at": 1792167901.0764604,
-  "updated_at": 1792179842.0490696,
-  "last_train_loss": 1.5210329835522205,
-  "last_val_loss": 4.566853209732578
+  "cumulative_round": 1700,
+  "source_fingerprint": "1432d495115e64a621103c641f9a462cdf7e8a8e053a83151009fbe67d6e5cd4",
+  "cycle_started_at": 1797233051.6255226,
+  "updated_at": 1797241735.316659,
+  "last_train_loss": 1.2376708679128012,
+  "last_val_loss": 4.548568512842593
 }

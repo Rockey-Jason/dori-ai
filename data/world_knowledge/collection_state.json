@@ -165,10 +165,19 @@
     "en:zoology",
     "ko:거시경제학",
     "ko:건축",
+    "ko:건축 실제 응용",
+    "ko:건축 작동 원리",
+    "ko:건축 핵심 개념",
     "ko:게임이론",
+    "ko:게임이론 실제 응용",
+    "ko:게임이론 작동 원리",
+    "ko:게임이론 핵심 개념",
     "ko:경영학",
     "ko:경제학",
     "ko:고고학",
+    "ko:고고학 실제 응용",
+    "ko:고고학 작동 원리",
+    "ko:고고학 핵심 개념",
     "ko:고대",
     "ko:고대 실제 응용",
     "ko:고대 작동 원리",
@@ -193,10 +202,22 @@
     "ko:광학 작동 원리",
     "ko:광학 핵심 개념",
     "ko:교육학",
+    "ko:교육학 실제 응용",
+    "ko:교육학 작동 원리",
+    "ko:교육학 핵심 개념",
     "ko:교통",
     "ko:국가",
+    "ko:국가 실제 응용",
+    "ko:국가 작동 원리",
+    "ko:국가 핵심 개념",
     "ko:국제관계",
+    "ko:국제관계 실제 응용",
+    "ko:국제관계 작동 원리",
+    "ko:국제관계 핵심 개념",
     "ko:국제법",
+    "ko:국제법 실제 응용",
+    "ko:국제법 작동 원리",
+    "ko:국제법 핵심 개념",
     "ko:그리스",
     "ko:그리스 실제 응용",
     "ko:그리스 작동 원리",
@@ -208,19 +229,37 @@
     "ko:기계학습 작동 원리",
     "ko:기계학습 핵심 개념",
     "ko:기상학",
+    "ko:기상학 실제 응용",
+    "ko:기상학 작동 원리",
+    "ko:기상학 핵심 개념",
     "ko:기하학",
     "ko:기하학 실제 응용",
     "ko:기하학 작동 원리",
     "ko:기하학 핵심 개념",
     "ko:기후학",
+    "ko:기후학 실제 응용",
+    "ko:기후학 작동 원리",
+    "ko:기후학 핵심 개념",
     "ko:나노기술",
+    "ko:나노기술 실제 응용",
+    "ko:나노기술 작동 원리",
+    "ko:나노기술 핵심 개념",
     "ko:논리학",
     "ko:논리학 실제 응용",
     "ko:논리학 작동 원리",
     "ko:논리학 핵심 개념",
     "ko:농구",
+    "ko:농구 실제 응용",
+    "ko:농구 작동 원리",
+    "ko:농구 핵심 개념",
     "ko:농업",
+    "ko:농업 실제 응용",
+    "ko:농업 작동 원리",
+    "ko:농업 핵심 개념",
     "ko:대륙",
+    "ko:대륙 실제 응용",
+    "ko:대륙 작동 원리",
+    "ko:대륙 핵심 개념",
     "ko:대수학",
     "ko:대수학 실제 응용",
     "ko:대수학 작동 원리",
@@ -230,11 +269,17 @@
     "ko:데이터베이스 작동 원리",
     "ko:데이터베이스 핵심 개념",
     "ko:도시",
+    "ko:도시 실제 응용",
+    "ko:도시 작동 원리",
+    "ko:도시 핵심 개념",
     "ko:동물학",
     "ko:동물학 실제 응용",
     "ko:동물학 작동 원리",
     "ko:동물학 핵심 개념",
     "ko:디자인",
+    "ko:디자인 실제 응용",
+    "ko:디자인 작동 원리",
+    "ko:디자인 핵심 개념",
     "ko:로마",
     "ko:로마 실제 응용",
     "ko:로마 작동 원리",
@@ -253,6 +298,9 @@
     "ko:무기화학 핵심 개념",
     "ko:무역",
     "ko:문법",
+    "ko:문법 실제 응용",
+    "ko:문법 작동 원리",
+    "ko:문법 핵심 개념",
     "ko:문학",
     "ko:물리학",
     "ko:물리학 실제 응용",
@@ -260,28 +308,55 @@
     "ko:물리학 핵심 개념",
     "ko:물리화학",
     "ko:미디어",
+    "ko:미디어 실제 응용",
+    "ko:미디어 작동 원리",
+    "ko:미디어 핵심 개념",
     "ko:미생물학",
     "ko:미생물학 실제 응용",
     "ko:미생물학 작동 원리",
     "ko:미생물학 핵심 개념",
     "ko:미술사",
+    "ko:미술사 실제 응용",
+    "ko:미술사 작동 원리",
+    "ko:미술사 핵심 개념",
     "ko:미시경제학",
     "ko:미적분",
     "ko:미적분 실제 응용",
     "ko:미적분 작동 원리",
     "ko:미적분 핵심 개념",
     "ko:민주주의",
+    "ko:민주주의 실제 응용",
+    "ko:민주주의 작동 원리",
+    "ko:민주주의 핵심 개념",
     "ko:반도체",
     "ko:번역",
+    "ko:번역 실제 응용",
+    "ko:번역 작동 원리",
+    "ko:번역 핵심 개념",
     "ko:법학",
+    "ko:법학 실제 응용",
+    "ko:법학 작동 원리",
+    "ko:법학 핵심 개념",
     "ko:별",
+    "ko:별 실제 응용",
+    "ko:별 작동 원리",
+    "ko:별 핵심 개념",
     "ko:블랙홀",
+    "ko:블랙홀 실제 응용",
+    "ko:블랙홀 작동 원리",
+    "ko:블랙홀 핵심 개념",
     "ko:사이버보안",
     "ko:사이버보안 실제 응용",
     "ko:사이버보안 작동 원리",
     "ko:사이버보안 핵심 개념",
     "ko:사진",
+    "ko:사진 실제 응용",
+    "ko:사진 작동 원리",
+    "ko:사진 핵심 개념",
     "ko:사회학",
+    "ko:사회학 실제 응용",
+    "ko:사회학 작동 원리",
+    "ko:사회학 핵심 개념",
     "ko:산업혁명",
     "ko:산업혁명 실제 응용",
     "ko:산업혁명 작동 원리",
@@ -291,6 +366,9 @@
     "ko:상대성이론 작동 원리",
     "ko:상대성이론 핵심 개념",
     "ko:생물다양성",
+    "ko:생물다양성 실제 응용",
+    "ko:생물다양성 작동 원리",
+    "ko:생물다양성 핵심 개념",
     "ko:생물학",
     "ko:생물학 실제 응용",
     "ko:생물학 작동 원리",
@@ -309,17 +387,26 @@
     "ko:세포 핵심 개념",
     "ko:소설",
     "ko:수도",
+    "ko:수도 실제 응용",
+    "ko:수도 작동 원리",
+    "ko:수도 핵심 개념",
     "ko:수학",
     "ko:수학 실제 응용",
     "ko:수학 작동 원리",
     "ko:수학 핵심 개념",
     "ko:스포츠",
+    "ko:스포츠 실제 응용",
+    "ko:스포츠 작동 원리",
+    "ko:스포츠 핵심 개념",
     "ko:시",
     "ko:식물학",
     "ko:식물학 실제 응용",
     "ko:식물학 작동 원리",
     "ko:식물학 핵심 개념",
     "ko:식품과학",
+    "ko:식품과학 실제 응용",
+    "ko:식품과학 작동 원리",
+    "ko:식품과학 핵심 개념",
     "ko:신경과학",
     "ko:신경과학 실제 응용",
     "ko:신경과학 작동 원리",
@@ -330,11 +417,17 @@
     "ko:신경망 핵심 개념",
     "ko:신화",
     "ko:심리학",
+    "ko:심리학 실제 응용",
+    "ko:심리학 작동 원리",
+    "ko:심리학 핵심 개념",
     "ko:알고리즘",
     "ko:알고리즘 실제 응용",
     "ko:알고리즘 작동 원리",
     "ko:알고리즘 핵심 개념",
     "ko:야구",
+    "ko:야구 실제 응용",
+    "ko:야구 작동 원리",
+    "ko:야구 핵심 개념",
     "ko:양자역학",
     "ko:양자역학 실제 응용",
     "ko:양자역학 작동 원리",
@@ -344,98 +437,187 @@
     "ko:언어 작동 원리",
     "ko:언어 핵심 개념",
     "ko:언어학",
+    "ko:언어학 실제 응용",
+    "ko:언어학 작동 원리",
+    "ko:언어학 핵심 개념",
     "ko:에너지",
     "ko:역사",
     "ko:역사 실제 응용",
     "ko:역사 작동 원리",
     "ko:역사 핵심 개념",
+    "ko:역사와 발전 건축",
+    "ko:역사와 발전 게임이론",
+    "ko:역사와 발전 고고학",
     "ko:역사와 발전 고대",
     "ko:역사와 발전 고대사",
     "ko:역사와 발전 고전역학",
     "ko:역사와 발전 과학",
     "ko:역사와 발전 광학",
+    "ko:역사와 발전 교육학",
+    "ko:역사와 발전 국가",
+    "ko:역사와 발전 국제관계",
+    "ko:역사와 발전 국제법",
     "ko:역사와 발전 그리스",
     "ko:역사와 발전 기계학습",
+    "ko:역사와 발전 기상학",
     "ko:역사와 발전 기하학",
+    "ko:역사와 발전 기후학",
+    "ko:역사와 발전 나노기술",
     "ko:역사와 발전 논리학",
+    "ko:역사와 발전 농구",
+    "ko:역사와 발전 농업",
+    "ko:역사와 발전 대륙",
     "ko:역사와 발전 대수학",
     "ko:역사와 발전 데이터베이스",
+    "ko:역사와 발전 도시",
     "ko:역사와 발전 동물학",
+    "ko:역사와 발전 디자인",
     "ko:역사와 발전 로마",
     "ko:역사와 발전 로봇공학",
     "ko:역사와 발전 면역학",
     "ko:역사와 발전 무기화학",
+    "ko:역사와 발전 문법",
     "ko:역사와 발전 물리학",
+    "ko:역사와 발전 미디어",
     "ko:역사와 발전 미생물학",
+    "ko:역사와 발전 미술사",
     "ko:역사와 발전 미적분",
+    "ko:역사와 발전 민주주의",
+    "ko:역사와 발전 번역",
+    "ko:역사와 발전 법학",
+    "ko:역사와 발전 별",
+    "ko:역사와 발전 블랙홀",
     "ko:역사와 발전 사이버보안",
+    "ko:역사와 발전 사진",
+    "ko:역사와 발전 사회학",
     "ko:역사와 발전 산업혁명",
     "ko:역사와 발전 상대성이론",
+    "ko:역사와 발전 생물다양성",
     "ko:역사와 발전 생물학",
     "ko:역사와 발전 생태학",
     "ko:역사와 발전 세계사",
     "ko:역사와 발전 세포",
+    "ko:역사와 발전 수도",
     "ko:역사와 발전 수학",
+    "ko:역사와 발전 스포츠",
     "ko:역사와 발전 식물학",
+    "ko:역사와 발전 식품과학",
     "ko:역사와 발전 신경과학",
     "ko:역사와 발전 신경망",
+    "ko:역사와 발전 심리학",
     "ko:역사와 발전 알고리즘",
+    "ko:역사와 발전 야구",
     "ko:역사와 발전 양자역학",
     "ko:역사와 발전 언어",
+    "ko:역사와 발전 언어학",
     "ko:역사와 발전 역사",
     "ko:역사와 발전 열역학",
+    "ko:역사와 발전 영어",
+    "ko:역사와 발전 올림픽",
     "ko:역사와 발전 왕조",
+    "ko:역사와 발전 요리",
+    "ko:역사와 발전 우주공학",
+    "ko:역사와 발전 우주론",
+    "ko:역사와 발전 우주탐사",
     "ko:역사와 발전 운영체제",
+    "ko:역사와 발전 원자력",
     "ko:역사와 발전 유기화학",
     "ko:역사와 발전 유럽사",
     "ko:역사와 발전 유전학",
     "ko:역사와 발전 윤리학",
+    "ko:역사와 발전 은하",
     "ko:역사와 발전 음향학",
     "ko:역사와 발전 의학",
     "ko:역사와 발전 인공지능",
+    "ko:역사와 발전 인구",
+    "ko:역사와 발전 인류학",
     "ko:역사와 발전 인식론",
     "ko:역사와 발전 인터넷",
     "ko:역사와 발전 자료구조",
+    "ko:역사와 발전 재료과학",
+    "ko:역사와 발전 재생에너지",
     "ko:역사와 발전 전자기학",
     "ko:역사와 발전 정보이론",
     "ko:역사와 발전 정수론",
     "ko:역사와 발전 제국",
     "ko:역사와 발전 조선",
+    "ko:역사와 발전 종교학",
     "ko:역사와 발전 주기율표",
     "ko:역사와 발전 중세",
+    "ko:역사와 발전 지구",
+    "ko:역사와 발전 지리학",
+    "ko:역사와 발전 지질학",
     "ko:역사와 발전 진화",
+    "ko:역사와 발전 천문학",
+    "ko:역사와 발전 철도",
     "ko:역사와 발전 철학",
+    "ko:역사와 발전 체스",
+    "ko:역사와 발전 축구",
     "ko:역사와 발전 컴퓨터",
+    "ko:역사와 발전 타이포그래피",
+    "ko:역사와 발전 태양계",
+    "ko:역사와 발전 토목공학",
     "ko:역사와 발전 통계",
     "ko:역사와 발전 프랑스",
     "ko:역사와 발전 프로그래밍",
     "ko:역사와 발전 한국사",
+    "ko:역사와 발전 한국어",
+    "ko:역사와 발전 항공",
     "ko:역사와 발전 해부학",
+    "ko:역사와 발전 해양학",
+    "ko:역사와 발전 헌법",
     "ko:역사와 발전 혁명",
     "ko:역사와 발전 화학",
     "ko:역사와 발전 화학결합",
     "ko:역사와 발전 확률",
+    "ko:역사와 발전 환경과학",
+    "ko:역사와 발전 회계학",
+    "ko:역사와 발전 회화",
     "ko:열역학",
     "ko:열역학 실제 응용",
     "ko:열역학 작동 원리",
     "ko:열역학 핵심 개념",
     "ko:영양학",
+    "ko:영양학 실제 응용",
+    "ko:영양학 작동 원리",
+    "ko:영양학 핵심 개념",
     "ko:영어",
+    "ko:영어 실제 응용",
+    "ko:영어 작동 원리",
+    "ko:영어 핵심 개념",
     "ko:영화",
     "ko:올림픽",
+    "ko:올림픽 실제 응용",
+    "ko:올림픽 작동 원리",
+    "ko:올림픽 핵심 개념",
     "ko:왕조",
     "ko:왕조 실제 응용",
     "ko:왕조 작동 원리",
     "ko:왕조 핵심 개념",
     "ko:요리",
+    "ko:요리 실제 응용",
+    "ko:요리 작동 원리",
+    "ko:요리 핵심 개념",
     "ko:우주공학",
+    "ko:우주공학 실제 응용",
+    "ko:우주공학 작동 원리",
+    "ko:우주공학 핵심 개념",
     "ko:우주론",
+    "ko:우주론 실제 응용",
+    "ko:우주론 작동 원리",
+    "ko:우주론 핵심 개념",
     "ko:우주탐사",
+    "ko:우주탐사 실제 응용",
+    "ko:우주탐사 작동 원리",
+    "ko:우주탐사 핵심 개념",
     "ko:운영체제",
     "ko:운영체제 실제 응용",
     "ko:운영체제 작동 원리",
     "ko:운영체제 핵심 개념",
     "ko:원자력",
+    "ko:원자력 실제 응용",
+    "ko:원자력 작동 원리",
+    "ko:원자력 핵심 개념",
     "ko:유기화학",
     "ko:유기화학 실제 응용",
     "ko:유기화학 작동 원리",
@@ -453,6 +635,9 @@
     "ko:윤리학 작동 원리",
     "ko:윤리학 핵심 개념",
     "ko:은하",
+    "ko:은하 실제 응용",
+    "ko:은하 작동 원리",
+    "ko:은하 핵심 개념",
     "ko:음악",
     "ko:음악이론",
     "ko:음향학",
@@ -470,7 +655,13 @@
     "ko:인공지능 작동 원리",
     "ko:인공지능 핵심 개념",
     "ko:인구",
+    "ko:인구 실제 응용",
+    "ko:인구 작동 원리",
+    "ko:인구 핵심 개념",
     "ko:인류학",
+    "ko:인류학 실제 응용",
+    "ko:인류학 작동 원리",
+    "ko:인류학 핵심 개념",
     "ko:인식론",
     "ko:인식론 실제 응용",
     "ko:인식론 작동 원리",
@@ -485,7 +676,13 @@
     "ko:자료구조 작동 원리",
     "ko:자료구조 핵심 개념",
     "ko:재료과학",
+    "ko:재료과학 실제 응용",
+    "ko:재료과학 작동 원리",
+    "ko:재료과학 핵심 개념",
     "ko:재생에너지",
+    "ko:재생에너지 실제 응용",
+    "ko:재생에너지 작동 원리",
+    "ko:재생에너지 핵심 개념",
     "ko:재즈",
     "ko:저장",
     "ko:전기공학",
@@ -510,6 +707,8 @@
     "ko:제국 작동 원리",
     "ko:제국 핵심 개념",
     "ko:조각",
+    "ko:조각 작동 원리",
+    "ko:조각 핵심 개념",
     "ko:조선",
     "ko:조선 실제 응용",
     "ko:조선 작동 원리",
@@ -524,28 +723,55 @@
     "ko:중세 작동 원리",
     "ko:중세 핵심 개념",
     "ko:지구",
+    "ko:지구 실제 응용",
+    "ko:지구 작동 원리",
+    "ko:지구 핵심 개념",
     "ko:지리학",
+    "ko:지리학 실제 응용",
+    "ko:지리학 작동 원리",
+    "ko:지리학 핵심 개념",
     "ko:지질학",
+    "ko:지질학 실제 응용",
+    "ko:지질학 작동 원리",
+    "ko:지질학 핵심 개념",
     "ko:진화",
     "ko:진화 실제 응용",
     "ko:진화 작동 원리",
     "ko:진화 핵심 개념",
     "ko:천문학",
+    "ko:천문학 실제 응용",
+    "ko:천문학 작동 원리",
+    "ko:천문학 핵심 개념",
     "ko:철도",
     "ko:철학",
     "ko:철학 실제 응용",
     "ko:철학 작동 원리",
     "ko:철학 핵심 개념",
     "ko:체스",
+    "ko:체스 실제 응용",
+    "ko:체스 작동 원리",
+    "ko:체스 핵심 개념",
     "ko:축구",
+    "ko:축구 실제 응용",
+    "ko:축구 작동 원리",
+    "ko:축구 핵심 개념",
     "ko:컴퓨터",
     "ko:컴퓨터 실제 응용",
     "ko:컴퓨터 작동 원리",
     "ko:컴퓨터 핵심 개념",
     "ko:클래식",
     "ko:타이포그래피",
+    "ko:타이포그래피 실제 응용",
+    "ko:타이포그래피 작동 원리",
+    "ko:타이포그래피 핵심 개념",
     "ko:태양계",
+    "ko:태양계 실제 응용",
+    "ko:태양계 작동 원리",
+    "ko:태양계 핵심 개념",
     "ko:토목공학",
+    "ko:토목공학 실제 응용",
+    "ko:토목공학 작동 원리",
+    "ko:토목공학 핵심 개념",
     "ko:통계",
     "ko:통계 실제 응용",
     "ko:통계 작동 원리",
@@ -565,13 +791,25 @@
     "ko:한국사 작동 원리",
     "ko:한국사 핵심 개념",
     "ko:한국어",
+    "ko:한국어 실제 응용",
+    "ko:한국어 작동 원리",
+    "ko:한국어 핵심 개념",
     "ko:항공",
+    "ko:항공 실제 응용",
+    "ko:항공 작동 원리",
+    "ko:항공 핵심 개념",
     "ko:해부학",
     "ko:해부학 실제 응용",
     "ko:해부학 작동 원리",
     "ko:해부학 핵심 개념",
     "ko:해양학",
+    "ko:해양학 실제 응용",
+    "ko:해양학 작동 원리",
+    "ko:해양학 핵심 개념",
     "ko:헌법",
+    "ko:헌법 실제 응용",
+    "ko:헌법 작동 원리",
+    "ko:헌법 핵심 개념",
     "ko:혁명",
     "ko:혁명 실제 응용",
     "ko:혁명 작동 원리",
@@ -590,1211 +828,20 @@
     "ko:확률 작동 원리",
     "ko:확률 핵심 개념",
     "ko:환경과학",
+    "ko:환경과학 실제 응용",
+    "ko:환경과학 작동 원리",
+    "ko:환경과학 핵심 개념",
     "ko:회계학",
+    "ko:회계학 실제 응용",
+    "ko:회계학 작동 원리",
+    "ko:회계학 핵심 개념",
     "ko:회화",
+    "ko:회화 실제 응용",
+    "ko:회화 작동 원리",
+    "ko:회화 핵심 개념",
     "ko:희곡"
   ],
   "pending": [
-    {
-      "language": "ko",
-      "query": "회계학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "회계학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "회계학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 회계학"
-    },
-    {
-      "language": "ko",
-      "query": "법학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "법학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "법학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 법학"
-    },
-    {
-      "language": "ko",
-      "query": "헌법 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "헌법 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "헌법 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 헌법"
-    },
-    {
-      "language": "ko",
-      "query": "국제법 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "국제법 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "국제법 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 국제법"
-    },
-    {
-      "language": "ko",
-      "query": "민주주의 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "민주주의 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "민주주의 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 민주주의"
-    },
-    {
-      "language": "ko",
-      "query": "국제관계 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "국제관계 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "국제관계 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 국제관계"
-    },
-    {
-      "language": "ko",
-      "query": "지리학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "지리학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "지리학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 지리학"
-    },
-    {
-      "language": "ko",
-      "query": "지질학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "지질학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "지질학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 지질학"
-    },
-    {
-      "language": "ko",
-      "query": "기후학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "기후학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "기후학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 기후학"
-    },
-    {
-      "language": "ko",
-      "query": "해양학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "해양학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "해양학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 해양학"
-    },
-    {
-      "language": "ko",
-      "query": "기상학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "기상학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "기상학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 기상학"
-    },
-    {
-      "language": "ko",
-      "query": "환경과학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "환경과학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "환경과학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 환경과학"
-    },
-    {
-      "language": "ko",
-      "query": "생물다양성 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "생물다양성 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "생물다양성 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 생물다양성"
-    },
-    {
-      "language": "ko",
-      "query": "재생에너지 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "재생에너지 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "재생에너지 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 재생에너지"
-    },
-    {
-      "language": "ko",
-      "query": "원자력 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "원자력 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "원자력 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 원자력"
-    },
-    {
-      "language": "ko",
-      "query": "태양계 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "태양계 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "태양계 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 태양계"
-    },
-    {
-      "language": "ko",
-      "query": "천문학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "천문학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "천문학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 천문학"
-    },
-    {
-      "language": "ko",
-      "query": "별 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "별 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "별 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 별"
-    },
-    {
-      "language": "ko",
-      "query": "은하 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "은하 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "은하 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 은하"
-    },
-    {
-      "language": "ko",
-      "query": "블랙홀 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "블랙홀 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "블랙홀 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 블랙홀"
-    },
-    {
-      "language": "ko",
-      "query": "우주론 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "우주론 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "우주론 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 우주론"
-    },
-    {
-      "language": "ko",
-      "query": "우주탐사 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "우주탐사 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "우주탐사 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 우주탐사"
-    },
-    {
-      "language": "ko",
-      "query": "지구 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "지구 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "지구 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 지구"
-    },
-    {
-      "language": "ko",
-      "query": "대륙 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "대륙 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "대륙 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 대륙"
-    },
-    {
-      "language": "ko",
-      "query": "국가 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "국가 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "국가 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 국가"
-    },
-    {
-      "language": "ko",
-      "query": "수도 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "수도 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "수도 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 수도"
-    },
-    {
-      "language": "ko",
-      "query": "인구 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "인구 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "인구 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 인구"
-    },
-    {
-      "language": "ko",
-      "query": "도시 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "도시 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "도시 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 도시"
-    },
-    {
-      "language": "ko",
-      "query": "건축 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "건축 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "건축 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 건축"
-    },
-    {
-      "language": "ko",
-      "query": "미술사 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "미술사 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "미술사 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 미술사"
-    },
-    {
-      "language": "ko",
-      "query": "회화 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "회화 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "회화 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 회화"
-    },
-    {
-      "language": "ko",
-      "query": "조각 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "조각 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "조각 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 조각"
-    },
-    {
-      "language": "ko",
-      "query": "음악 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "음악 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "음악 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 음악"
-    },
-    {
-      "language": "ko",
-      "query": "음악이론 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "음악이론 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "음악이론 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 음악이론"
-    },
-    {
-      "language": "ko",
-      "query": "클래식 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "클래식 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "클래식 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 클래식"
-    },
-    {
-      "language": "ko",
-      "query": "재즈 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "재즈 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "재즈 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 재즈"
-    },
-    {
-      "language": "ko",
-      "query": "영화 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "영화 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "영화 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 영화"
-    },
-    {
-      "language": "ko",
-      "query": "문학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "문학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "문학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 문학"
-    },
-    {
-      "language": "ko",
-      "query": "소설 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "소설 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "소설 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 소설"
-    },
-    {
-      "language": "ko",
-      "query": "시 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "시 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "시 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 시"
-    },
-    {
-      "language": "ko",
-      "query": "희곡 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "희곡 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "희곡 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 희곡"
-    },
-    {
-      "language": "ko",
-      "query": "신화 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "신화 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "신화 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 신화"
-    },
-    {
-      "language": "ko",
-      "query": "종교학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "종교학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "종교학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 종교학"
-    },
-    {
-      "language": "ko",
-      "query": "언어학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "언어학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "언어학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 언어학"
-    },
-    {
-      "language": "ko",
-      "query": "한국어 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "한국어 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "한국어 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 한국어"
-    },
-    {
-      "language": "ko",
-      "query": "영어 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "영어 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "영어 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 영어"
-    },
-    {
-      "language": "ko",
-      "query": "문법 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "문법 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "문법 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 문법"
-    },
-    {
-      "language": "ko",
-      "query": "번역 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "번역 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "번역 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 번역"
-    },
-    {
-      "language": "ko",
-      "query": "교육학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "교육학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "교육학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 교육학"
-    },
-    {
-      "language": "ko",
-      "query": "심리학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "심리학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "심리학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 심리학"
-    },
-    {
-      "language": "ko",
-      "query": "사회학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "사회학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "사회학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 사회학"
-    },
-    {
-      "language": "ko",
-      "query": "인류학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "인류학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "인류학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 인류학"
-    },
-    {
-      "language": "ko",
-      "query": "고고학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "고고학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "고고학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 고고학"
-    },
-    {
-      "language": "ko",
-      "query": "미디어 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "미디어 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "미디어 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 미디어"
-    },
-    {
-      "language": "ko",
-      "query": "스포츠 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "스포츠 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "스포츠 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 스포츠"
-    },
-    {
-      "language": "ko",
-      "query": "축구 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "축구 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "축구 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 축구"
-    },
-    {
-      "language": "ko",
-      "query": "농구 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "농구 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "농구 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 농구"
-    },
-    {
-      "language": "ko",
-      "query": "야구 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "야구 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "야구 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 야구"
-    },
-    {
-      "language": "ko",
-      "query": "체스 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "체스 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "체스 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 체스"
-    },
-    {
-      "language": "ko",
-      "query": "올림픽 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "올림픽 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "올림픽 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 올림픽"
-    },
-    {
-      "language": "ko",
-      "query": "게임이론 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "게임이론 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "게임이론 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 게임이론"
-    },
-    {
-      "language": "ko",
-      "query": "디자인 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "디자인 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "디자인 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 디자인"
-    },
-    {
-      "language": "ko",
-      "query": "타이포그래피 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "타이포그래피 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "타이포그래피 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 타이포그래피"
-    },
-    {
-      "language": "ko",
-      "query": "사진 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "사진 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "사진 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 사진"
-    },
-    {
-      "language": "ko",
-      "query": "요리 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "요리 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "요리 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 요리"
-    },
-    {
-      "language": "ko",
-      "query": "농업 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "농업 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "농업 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 농업"
-    },
-    {
-      "language": "ko",
-      "query": "식품과학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "식품과학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "식품과학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 식품과학"
-    },
-    {
-      "language": "ko",
-      "query": "영양학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "영양학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "영양학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 영양학"
-    },
-    {
-      "language": "ko",
-      "query": "교통 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "교통 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "교통 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 교통"
-    },
-    {
-      "language": "ko",
-      "query": "철도 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "철도 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "철도 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 철도"
-    },
-    {
-      "language": "ko",
-      "query": "항공 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "항공 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "항공 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 항공"
-    },
-    {
-      "language": "ko",
-      "query": "우주공학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "우주공학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "우주공학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 우주공학"
-    },
-    {
-      "language": "ko",
-      "query": "토목공학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "토목공학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "토목공학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 토목공학"
-    },
-    {
-      "language": "ko",
-      "query": "재료과학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "재료과학 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "재료과학 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 재료과학"
-    },
-    {
-      "language": "ko",
-      "query": "나노기술 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "나노기술 작동 원리"
-    },
-    {
-      "language": "ko",
-      "query": "나노기술 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사와 발전 나노기술"
-    },
     {
       "language": "ko",
       "query": "전기공학 핵심 개념"
@@ -4645,19 +3692,7 @@
     },
     {
       "language": "ko",
-      "query": "수학 작동 원리"
-    },
-    {
-      "language": "ko",
       "query": "수학 사례와 영향"
-    },
-    {
-      "language": "ko",
-      "query": "논리학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "논리학 실제 응용"
     },
     {
       "language": "ko",
@@ -4690,10 +3725,6 @@
     {
       "language": "ko",
       "query": "수학사 관련 개념"
-    },
-    {
-      "language": "ko",
-      "query": "대수학 작동 원리"
     },
     {
       "language": "ko",
@@ -4761,10 +3792,6 @@
     },
     {
       "language": "ko",
-      "query": "물리학 작동 원리"
-    },
-    {
-      "language": "ko",
       "query": "물리학 사례와 영향"
     },
     {
@@ -4786,10 +3813,6 @@
     {
       "language": "ko",
       "query": "인공지능 사례와 영향"
-    },
-    {
-      "language": "ko",
-      "query": "인공지능 작동 원리"
     },
     {
       "language": "ko",
@@ -4925,10 +3948,6 @@
     },
     {
       "language": "ko",
-      "query": "운영체제 작동 원리"
-    },
-    {
-      "language": "ko",
       "query": "운영체제 사례와 영향"
     },
     {
@@ -4945,19 +3964,11 @@
     },
     {
       "language": "ko",
-      "query": "과학 작동 원리"
-    },
-    {
-      "language": "ko",
       "query": "여성 관련 개념"
     },
     {
       "language": "ko",
       "query": "여성 역사와 발전"
-    },
-    {
-      "language": "ko",
-      "query": "알고리즘 작동 원리"
     },
     {
       "language": "ko",
@@ -5117,10 +4128,6 @@
     },
     {
       "language": "ko",
-      "query": "데이터베이스 작동 원리"
-    },
-    {
-      "language": "ko",
       "query": "데이터베이스 사례와 영향"
     },
     {
@@ -5269,10 +4276,6 @@
     },
     {
       "language": "ko",
-      "query": "로봇공학 작동 원리"
-    },
-    {
-      "language": "ko",
       "query": "로봇공학 사례와 영향"
     },
     {
@@ -5357,14 +4360,6 @@
     },
     {
       "language": "ko",
-      "query": "양자역학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "양자역학 실제 응용"
-    },
-    {
-      "language": "ko",
       "query": "엔트로피 관련 개념"
     },
     {
@@ -5414,10 +4409,6 @@
     {
       "language": "ko",
       "query": "알베르트 아인슈타인 역사와 발전"
-    },
-    {
-      "language": "ko",
-      "query": "상대성이론 실제 응용"
     },
     {
       "language": "ko",
@@ -5661,14 +4652,6 @@
     },
     {
       "language": "ko",
-      "query": "주기율표 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "주기율표 핵심 개념"
-    },
-    {
-      "language": "ko",
       "query": "확장 주기율표 관련 개념"
     },
     {
@@ -5698,14 +4681,6 @@
     {
       "language": "ko",
       "query": "화학 결합 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "생물학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "생물학 실제 응용"
     },
     {
       "language": "ko",
@@ -5805,14 +4780,6 @@
     },
     {
       "language": "ko",
-      "query": "식물학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "식물학 실제 응용"
-    },
-    {
-      "language": "ko",
       "query": "분자유전학 작동 원리"
     },
     {
@@ -5909,14 +4876,6 @@
     },
     {
       "language": "ko",
-      "query": "동물학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "동물학 실제 응용"
-    },
-    {
-      "language": "ko",
       "query": "해부학 관련 개념"
     },
     {
@@ -5930,10 +4889,6 @@
     {
       "language": "ko",
       "query": "윌리엄 헌터 (해부학자) 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "신경과학 작동 원리"
     },
     {
       "language": "ko",
@@ -6073,14 +5028,6 @@
     },
     {
       "language": "ko",
-      "query": "역사 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "역사 핵심 개념"
-    },
-    {
-      "language": "ko",
       "query": "대체 역사 관련 개념"
     },
     {
@@ -6162,10 +5109,6 @@
     {
       "language": "ko",
       "query": "동로마 제국 관련 개념"
-    },
-    {
-      "language": "ko",
-      "query": "철학 작동 원리"
     },
     {
       "language": "ko",
@@ -6365,10 +5308,6 @@
     },
     {
       "language": "ko",
-      "query": "혁명 작동 원리"
-    },
-    {
-      "language": "ko",
       "query": "혁명 사례와 영향"
     },
     {
@@ -6402,14 +5341,6 @@
     {
       "language": "ko",
       "query": "제4차 산업혁명 관련 개념"
-    },
-    {
-      "language": "ko",
-      "query": "프랑스 실제 응용"
-    },
-    {
-      "language": "ko",
-      "query": "프랑스 핵심 개념"
     },
     {
       "language": "ko",
@@ -6549,14 +5480,6 @@
     },
     {
       "language": "ko",
-      "query": "윤리학 핵심 개념"
-    },
-    {
-      "language": "ko",
-      "query": "윤리학 실제 응용"
-    },
-    {
-      "language": "ko",
       "query": "공존윤리학 작동 원리"
     },
     {
@@ -6586,10 +5509,6 @@
     {
       "language": "ko",
       "query": "아르투어 쇼펜하우어 관련 개념"
-    },
-    {
-      "language": "ko",
-      "query": "인식론 실제 응용"
     },
     {
       "language": "ko",
@@ -6730,57 +5649,2238 @@
     {
       "language": "ko",
       "query": "역사와 발전 경영학"
+    },
+    {
+      "language": "ko",
+      "query": "중앙대학교 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "중앙대학교 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "XBRL 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "XBRL 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "과학사상사 연표 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "과학사상사 연표 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "펜실베이니아 대학교 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "펜실베이니아 대학교 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "이익 (경제학) 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "이익 (경제학) 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "회계 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "회계 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "로체스터 대학교 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "로체스터 대학교 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "카를 슈미트 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "카를 슈미트 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "실용주의 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "실용주의 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "법학전문대학원 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "법학전문대학원 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "역사법학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "역사법학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "대한민국 헌법 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "대한민국 헌법 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "김종인 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "김종인 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "유신 체제 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "유신 체제 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "시민 사회 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "시민 사회 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "이토 히로부미 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "이토 히로부미 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "전시국제법 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "전시국제법 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "공개 회사 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "공개 회사 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "국제 개발 연구 대학원 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "국제 개발 연구 대학원 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "국제법의 역사 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "국제법의 역사 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "인민민주주의 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "인민민주주의 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "국제 관계 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "국제 관계 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "패권 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "패권 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "힘 (국제 관계) 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "힘 (국제 관계) 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "인문지리학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "인문지리학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "자연지리학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "자연지리학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "지리학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "지리학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "여성주의 지리학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "여성주의 지리학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "지질학의 원리 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "지질학의 원리 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "창조과학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "창조과학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "수문지질학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "수문지질학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "지질학자 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "지질학자 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "토목지질학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "토목지질학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "지질학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "지질학 (생물학) 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "지질학 (생물학) 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "지도 배치 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "지도 배치 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "적외선 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "적외선 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "기후학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "기후학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "선사 시대 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "선사 시대 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "수산학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "수산학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "침강 (해양학) 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "침강 (해양학) 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "헨트 대학교 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "헨트 대학교 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "해양학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "환류 (해양학) 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "환류 (해양학) 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "계절 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "계절 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "로버트 훅 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "로버트 훅 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "농업기상학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "농업기상학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "기상학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "기상학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "기상 점성술 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "기상 점성술 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "진화생물학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "진화생물학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "생물다양성 감소 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "생물다양성 감소 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "변동성 재생 에너지 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "변동성 재생 에너지 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "지속 가능한 에너지 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "지속 가능한 에너지 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "조력 발전 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "조력 발전 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "파력 발전 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "파력 발전 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "재생 가능 에너지 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "재생 가능 에너지 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "풍력 발전 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "풍력 발전 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "원자력 발전소 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "원자력 발전소 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "한울원자력발전소 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "한울원자력발전소 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "프랑스의 원자력 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "프랑스의 원자력 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "대한민국의 원자력 발전 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "대한민국의 원자력 발전 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "태양계를 벗어난 인조물 목록 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "태양계를 벗어난 인조물 목록 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "미국 항공 우주국 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "미국 항공 우주국 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "외계 행성 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "외계 행성 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "갈릴레오 갈릴레이 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "갈릴레오 갈릴레이 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "해왕성의 위성 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "해왕성의 위성 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "태양년 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "태양년 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "태양계의 형성과 진화 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "태양계의 형성과 진화 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "행성 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "행성 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "천문학적 고통의 위험 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "천문학적 고통의 위험 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "허블 우주망원경 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "허블 우주망원경 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "시차 (천문학) 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "시차 (천문학) 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "RFID 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "RFID 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "항성 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "항성 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "베텔게우스 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "베텔게우스 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "ΛCDM 모형 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "ΛCDM 모형 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "다중 우주론 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "다중 우주론 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "블랙홀 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "블랙홀 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "암흑물질 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "암흑물질 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "비리얼 정리 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "비리얼 정리 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "우주 거리 사다리 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "우주 거리 사다리 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "은하 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "은하 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "나선 은하 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "나선 은하 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "블랙홀 증발 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "블랙홀 증발 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "블랙홀 정보 역설 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "블랙홀 정보 역설 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "천체물리학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "천체물리학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "대폭발 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "대폭발 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "우주의 역사 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "우주의 역사 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "우주 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "우주 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "나로우주센터 우주과학관 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "나로우주센터 우주과학관 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "우주 탐사 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "우주 탐사 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "우주선 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "우주선 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "이스라엘-팔레스타인 분쟁 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "이스라엘-팔레스타인 분쟁 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "생성형 AI 포르노그래피 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "생성형 AI 포르노그래피 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "지구 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "지구의 역사 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "지구의 역사 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "판 구조론 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "판 구조론 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "아시아 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "아시아 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "남아메리카 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "남아메리카 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "KF-21 보라매 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "KF-21 보라매 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "국가 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "남북통일 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "남북통일 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "서울특별시 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "서울특별시 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "문화어 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "문화어 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "엘리베이터 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "엘리베이터 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "최소제곱법 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "최소제곱법 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "안성시 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "안성시 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "도시 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "도시 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "오타루시 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "오타루시 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "문명 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "문명 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "바로크 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "바로크 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "건축의 역사 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "건축의 역사 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "건축공학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "건축공학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "마르셀 뒤샹 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "마르셀 뒤샹 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "풍경화 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "풍경화 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "생태 예술 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "생태 예술 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "사이보그 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "사이보그 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "다이아몬드 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "다이아몬드 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "서양 미술사 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "서양 미술사 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "도상학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "도상학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "미술 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "미술 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "시간 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "시간 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "화기 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "화기 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "마르크 샤갈 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "마르크 샤갈 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "회화의 역사 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "회화의 역사 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "르네상스 미술 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "르네상스 미술 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "크리스티안 하위헌스 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "크리스티안 하위헌스 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "넓이 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "넓이 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "조각 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 조각"
+    },
+    {
+      "language": "ko",
+      "query": "음악 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "음악 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "음악 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 음악"
+    },
+    {
+      "language": "ko",
+      "query": "음악이론 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "음악이론 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "음악이론 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 음악이론"
+    },
+    {
+      "language": "ko",
+      "query": "클래식 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "클래식 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "클래식 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 클래식"
+    },
+    {
+      "language": "ko",
+      "query": "재즈 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "재즈 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "재즈 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 재즈"
+    },
+    {
+      "language": "ko",
+      "query": "영화 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "영화 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "영화 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 영화"
+    },
+    {
+      "language": "ko",
+      "query": "문학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "문학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "문학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 문학"
+    },
+    {
+      "language": "ko",
+      "query": "소설 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "소설 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "소설 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 소설"
+    },
+    {
+      "language": "ko",
+      "query": "시 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "시 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "시 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 시"
+    },
+    {
+      "language": "ko",
+      "query": "희곡 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "희곡 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "희곡 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 희곡"
+    },
+    {
+      "language": "ko",
+      "query": "신화 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "신화 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "신화 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 신화"
+    },
+    {
+      "language": "ko",
+      "query": "종교학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "종교학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "종교학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "일본의 불교 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "일본의 불교 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "회복주의 기독교 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "회복주의 기독교 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "부정 (언어학) 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "부정 (언어학) 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "인지언어학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "인지언어학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "의미론 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "의미론 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "언어학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "심리언어학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "심리언어학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "비교언어학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "비교언어학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "메타언어학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "메타언어학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "CJ그룹 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "CJ그룹 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "SK텔레콤 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "SK텔레콤 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "라디오 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "라디오 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "아키네이터 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "아키네이터 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "한글전용과 국한문혼용 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "한글전용과 국한문혼용 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "한국어 위키 목록 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "한국어 위키 목록 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "고대 한국어 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "고대 한국어 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "영어의 역사 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "영어의 역사 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "생성문법 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "생성문법 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "유한 상태 기계 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "유한 상태 기계 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "문법 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "고대 그리스어 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "고대 그리스어 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "역사적 문법적 방법 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "역사적 문법적 방법 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "번역 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "하프 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "하프 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "딜타이 교육학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "딜타이 교육학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "정채기 (1962년) 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "정채기 (1962년) 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "교육 기술 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "교육 기술 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "교육학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "비교교육학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "비교교육학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "분석심리학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "분석심리학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "인지심리학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "인지심리학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "발달심리학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "발달심리학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "사회학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "사회학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "사회학 이론 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "사회학 이론 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "아비투스 (사회학) 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "아비투스 (사회학) 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "인터넷 사회학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "인터넷 사회학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "과학지식사회학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "과학지식사회학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "인류학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "인류학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "여성주의 인류학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "여성주의 인류학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "응용인류학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "응용인류학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "사회인류학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "사회인류학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "여성주의 고고학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "여성주의 고고학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "사회과학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "사회과학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "고고학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "성서고고학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "성서고고학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "유튜브 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "유튜브 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "히트파이프 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "히트파이프 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "E스포츠 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "E스포츠 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "FC 서울 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "FC 서울 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "스포츠 유틸리티 자동차 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "스포츠 유틸리티 자동차 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "태권도 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "태권도 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "대구 FC 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "대구 FC 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "타워 브리지 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "타워 브리지 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "닐스 보어 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "닐스 보어 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "방어 기제 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "방어 기제 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "축구의 역사 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "축구의 역사 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "FC 바이에른 뮌헨 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "FC 바이에른 뮌헨 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "신약과 싸워라 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "신약과 싸워라 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "스포츠 심리학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "스포츠 심리학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "콩고 민주 공화국 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "콩고 민주 공화국 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "전미 농구 협회 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "전미 농구 협회 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "농구 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "농구 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "5·18 광주 민주화 운동 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "5·18 광주 민주화 운동 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "오스트리아 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "오스트리아 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "삼진법 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "삼진법 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "KBO 리그 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "KBO 리그 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "체스 용어 목록 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "체스 용어 목록 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "체스 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "체스 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "체스의 역사 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "체스의 역사 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "노태우 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "노태우 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "GIF 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "GIF 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "1988년 하계 올림픽 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "1988년 하계 올림픽 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "올림픽 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "올림픽 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "자연선택 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "자연선택 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "대한민국의 고등학교 사회 교과목 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "대한민국의 고등학교 사회 교과목 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "디자인 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "디자인 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "게임 디자인 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "게임 디자인 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "역공학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "역공학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "패션 디자인 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "패션 디자인 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "얀 치홀트 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "얀 치홀트 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "인쇄기 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "인쇄기 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "벡터 그래픽스 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "벡터 그래픽스 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "타이포그래피 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "H.264/MPEG-4 AVC 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "H.264/MPEG-4 AVC 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "기계식 조준기 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "기계식 조준기 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "사진 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "인스타그램 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "인스타그램 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "미국 요리 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "미국 요리 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "지중해 요리 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "지중해 요리 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "떡볶이 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "떡볶이 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "최고의 요리 비결 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "최고의 요리 비결 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "한국 요리 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "한국 요리 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "이집트 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "이집트 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "레닌주의 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "레닌주의 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "아워홈 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "아워홈 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "앤트로픽 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "앤트로픽 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "한국과학기술원 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "한국과학기술원 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "와해성 기술 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "와해성 기술 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "재료과학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "재료과학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "기전공학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "기전공학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "산업공학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "산업공학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 영양학"
+    },
+    {
+      "language": "ko",
+      "query": "교통 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "교통 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "교통 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "역사와 발전 교통"
+    },
+    {
+      "language": "ko",
+      "query": "철도 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "철도 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "철도 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "열차 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "열차 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "수도권 전철 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "수도권 전철 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "말레이시아 항공 370편 실종 사건 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "말레이시아 항공 370편 실종 사건 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "터보제트 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "터보제트 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "원정 적층제조 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "원정 적층제조 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "9·11 테러 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "9·11 테러 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "시스템 공학 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "시스템 공학 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "항공우주공학 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "항공우주공학 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "토목공학 관련 개념"
+    },
+    {
+      "language": "ko",
+      "query": "토목공학 역사와 발전"
+    },
+    {
+      "language": "ko",
+      "query": "발광 다이오드 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "발광 다이오드 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "합금 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "합금 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "나노 기술 실제 응용"
+    },
+    {
+      "language": "ko",
+      "query": "나노 기술 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "트랜지스터 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "트랜지스터 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "가상화 작동 원리"
+    },
+    {
+      "language": "ko",
+      "query": "가상화 사례와 영향"
+    },
+    {
+      "language": "ko",
+      "query": "기술적 특이점 핵심 개념"
+    },
+    {
+      "language": "ko",
+      "query": "기술적 특이점 실제 응용"
     }
   ],
   "expanded_titles": [
+    "ko:1988년 하계 올림픽",
+    "ko:5·18 광주 민주화 운동",
+    "ko:9·11 테러",
     "ko:api",
     "ko:bbc 월드 서비스",
+    "ko:cj그룹",
     "ko:dna",
+    "ko:e스포츠",
+    "ko:fc 바이에른 뮌헨",
+    "ko:fc 서울",
+    "ko:gif",
+    "ko:h.264/mpeg-4 avc",
     "ko:imdb",
+    "ko:kbo 리그",
+    "ko:kf-21 보라매",
     "ko:oci (기업)",
+    "ko:rfid",
+    "ko:sk텔레콤",
+    "ko:xbrl",
     "ko:zeta (운영체제)",
+    "ko:λcdm 모형",
+    "ko:가상화",
     "ko:갈루아 코호몰로지",
+    "ko:갈릴레오 갈릴레이",
     "ko:개념 증명",
     "ko:객체 지향 프로그래밍",
+    "ko:건축공학",
+    "ko:건축의 역사",
+    "ko:게임 디자인",
     "ko:게임 이론",
     "ko:경제",
     "ko:계산기하학",
     "ko:계산신경과학",
+    "ko:계절",
+    "ko:고고학",
     "ko:고대 그리스",
+    "ko:고대 그리스어",
+    "ko:고대 한국어",
     "ko:고대사",
     "ko:고려",
     "ko:고전 전자기학",
     "ko:고전역학",
     "ko:고전유전학",
+    "ko:공개 회사",
     "ko:공성무기",
     "ko:공존윤리학",
     "ko:과학",
     "ko:과학사",
+    "ko:과학사상사 연표",
+    "ko:과학지식사회학",
     "ko:광학",
+    "ko:교육 기술",
+    "ko:교육학",
+    "ko:국가",
     "ko:국민주권",
     "ko:국방혁신 4.0",
+    "ko:국제 개발 연구 대학원",
+    "ko:국제 관계",
     "ko:국제 윤리학",
+    "ko:국제법",
+    "ko:국제법의 역사",
     "ko:그레고리력",
     "ko:그레이트북스",
     "ko:그리스",
     "ko:그리스의 역사",
     "ko:기계 학습",
     "ko:기계공학",
+    "ko:기계식 조준기",
+    "ko:기상 점성술",
+    "ko:기상학",
+    "ko:기술적 특이점",
     "ko:기억 장치",
+    "ko:기전공학",
     "ko:기하학",
+    "ko:기후학",
+    "ko:김종인",
+    "ko:나노 기술",
+    "ko:나로우주센터 우주과학관",
+    "ko:나선 은하",
+    "ko:남북통일",
+    "ko:남아메리카",
+    "ko:넓이",
     "ko:노벨상",
+    "ko:노태우",
     "ko:논리학",
+    "ko:농구",
+    "ko:농업",
+    "ko:농업기상학",
+    "ko:닐스 보어",
+    "ko:다이아몬드",
+    "ko:다중 우주론",
     "ko:달력",
     "ko:당진시",
+    "ko:대구 fc",
     "ko:대논리학",
     "ko:대수기하학",
     "ko:대수학",
     "ko:대체 역사",
+    "ko:대폭발",
+    "ko:대한민국 헌법",
     "ko:대한민국의 고등학교 교과목",
+    "ko:대한민국의 고등학교 사회 교과목",
     "ko:대한민국의 역대 고등학교 교과목",
+    "ko:대한민국의 원자력 발전",
     "ko:대한민국의 인터넷 신조어 목록",
     "ko:데이터 모델",
     "ko:데이터베이스",
+    "ko:도상학",
+    "ko:도시",
     "ko:도파관 (전자기학)",
     "ko:독성",
     "ko:동로마 제국",
@@ -6789,122 +7889,228 @@
     "ko:동이",
     "ko:두산그룹",
     "ko:등대",
+    "ko:디자인",
+    "ko:딜타이 교육학",
     "ko:딥 러닝",
+    "ko:떡볶이",
+    "ko:라디오",
+    "ko:레닌주의",
     "ko:레온하르트 오일러",
     "ko:로마",
     "ko:로마 가톨릭교회",
+    "ko:로버트 훅",
     "ko:로봇공학",
+    "ko:로체스터 대학교",
     "ko:루이 파스퇴르",
     "ko:르네 데카르트",
+    "ko:르네상스 미술",
     "ko:리처드 도킨스",
+    "ko:마르셀 뒤샹",
+    "ko:마르크 샤갈",
     "ko:마오쩌둥",
     "ko:마일",
+    "ko:말레이시아 항공 370편 실종 사건",
     "ko:메소포타미아",
     "ko:메커니즘",
+    "ko:메타언어학",
     "ko:메타윤리학",
     "ko:면역계",
     "ko:면역학",
     "ko:모놀리식 커널",
     "ko:몽골 제국",
     "ko:무기화학",
+    "ko:문명",
+    "ko:문법",
+    "ko:문화어",
     "ko:물리학",
     "ko:물리학의 분과",
     "ko:물리학의 역사",
     "ko:물리화학",
+    "ko:미국 요리",
+    "ko:미국 항공 우주국",
     "ko:미생물학",
+    "ko:미술",
     "ko:미적분학",
+    "ko:민주주의",
     "ko:밈",
+    "ko:바로크",
     "ko:바버라 매클린톡",
     "ko:반야심경",
+    "ko:발광 다이오드",
+    "ko:발달심리학",
+    "ko:방어 기제",
+    "ko:번역",
+    "ko:법학전문대학원",
     "ko:베이징시",
+    "ko:베텔게우스",
+    "ko:벡터 그래픽스",
+    "ko:변동성 재생 에너지",
     "ko:보안",
+    "ko:부정 (언어학)",
     "ko:부피",
     "ko:분류학",
+    "ko:분석심리학",
     "ko:분자생물학",
     "ko:분자유전학",
     "ko:불확정성 원리",
     "ko:블랙박스",
+    "ko:블랙홀",
     "ko:블랙홀 열역학",
+    "ko:블랙홀 정보 역설",
+    "ko:블랙홀 증발",
+    "ko:비교교육학",
+    "ko:비교언어학",
+    "ko:비리얼 정리",
     "ko:사이버 보안 연구원",
     "ko:사이버테러리즘",
+    "ko:사이보그",
     "ko:사전",
+    "ko:사진",
+    "ko:사회과학",
     "ko:사회생물학",
+    "ko:사회인류학",
+    "ko:사회학",
+    "ko:사회학 이론",
     "ko:산업 혁명",
+    "ko:산업공학",
+    "ko:삼진법",
     "ko:상대성이론",
     "ko:생명과학",
     "ko:생물 분류",
+    "ko:생물다양성 감소",
     "ko:생물학",
     "ko:생물학의 역사",
+    "ko:생성문법",
     "ko:생성적 적대 신경망",
+    "ko:생성형 ai 포르노그래피",
+    "ko:생태 예술",
     "ko:생태학",
+    "ko:서양 미술사",
+    "ko:서울특별시",
+    "ko:선사 시대",
     "ko:선형대수학",
+    "ko:성서고고학",
     "ko:세계사 (분야)",
     "ko:세계사 연표",
     "ko:세계의 역사",
     "ko:세조 (조선)",
     "ko:소크라테스",
     "ko:소프트웨어",
+    "ko:수도권 전철",
     "ko:수론",
     "ko:수리물리학",
+    "ko:수문지질학",
+    "ko:수산학",
     "ko:수학",
     "ko:수학사",
     "ko:순환 신경망",
     "ko:스토아 학파",
+    "ko:스포츠 심리학",
+    "ko:스포츠 유틸리티 자동차",
+    "ko:시간",
     "ko:시공간",
     "ko:시뮬레이션",
+    "ko:시민 사회",
+    "ko:시스템 공학",
+    "ko:시차 (천문학)",
     "ko:식물학",
     "ko:신경과학",
+    "ko:신약과 싸워라",
+    "ko:실용주의",
     "ko:실존주의",
     "ko:실학",
+    "ko:심리언어학",
     "ko:심리학",
     "ko:아르투어 쇼펜하우어",
     "ko:아리스토텔레스",
+    "ko:아비투스 (사회학)",
+    "ko:아시아",
+    "ko:아워홈",
     "ko:아이작 뉴턴",
     "ko:아치볼드 비비언 힐",
+    "ko:아키네이터",
+    "ko:안성시",
     "ko:안톤 차일링거",
     "ko:알고리즘",
     "ko:알렉산더 플레밍",
     "ko:알베르트 아인슈타인",
     "ko:암세포",
+    "ko:암흑물질",
+    "ko:앤트로픽",
     "ko:앨런 튜링",
+    "ko:야구",
+    "ko:얀 치홀트",
     "ko:양자 기계 학습",
     "ko:양자 열역학",
     "ko:양자역학",
     "ko:양자역학 개론",
     "ko:양자역학에서의 측정",
     "ko:양자역학의 연표",
+    "ko:언어학",
     "ko:에니그마 기계",
     "ko:에마뉘엘 샤르팡티에",
     "ko:엔트로피",
+    "ko:엘리베이터",
     "ko:여성",
     "ko:여성 사정",
+    "ko:여성주의 고고학",
+    "ko:여성주의 인류학",
     "ko:여성주의 정치 생태학",
+    "ko:여성주의 지리학",
+    "ko:역공학",
     "ko:역사",
+    "ko:역사법학",
+    "ko:역사적 문법적 방법",
     "ko:역학 (물리학)",
     "ko:열역학 제0법칙",
+    "ko:열차",
     "ko:영상 및 음성 단자",
+    "ko:영어",
+    "ko:영어의 역사",
     "ko:오스만 제국",
+    "ko:오스트리아",
+    "ko:오타루시",
+    "ko:올림픽",
     "ko:와이파이",
+    "ko:와해성 기술",
+    "ko:외계 행성",
+    "ko:우주",
+    "ko:우주 거리 사다리",
+    "ko:우주 탐사",
+    "ko:우주선",
+    "ko:우주의 역사",
     "ko:운영체제",
     "ko:운영체제의 역사",
+    "ko:원자력 발전소",
+    "ko:원정 적층제조",
     "ko:웨이백 머신",
     "ko:위키",
     "ko:윌리엄 헌터 (해부학자)",
     "ko:유기 화합물",
     "ko:유럽의 역사",
+    "ko:유신 체제",
     "ko:유전학",
     "ko:유전학의 역사",
     "ko:유체동역학",
+    "ko:유튜브",
     "ko:유학 (학문)",
+    "ko:유한 상태 기계",
     "ko:윤리학",
+    "ko:은하",
     "ko:음악",
     "ko:음향학",
     "ko:응용생태학",
     "ko:응용수학",
+    "ko:응용인류학",
+    "ko:의미론",
     "ko:의학",
     "ko:이론물리학",
     "ko:이병도",
+    "ko:이스라엘-팔레스타인 분쟁",
     "ko:이승만",
+    "ko:이익 (경제학)",
+    "ko:이집트",
+    "ko:이토 히로부미",
     "ko:이화학당",
     "ko:인공 신경망",
     "ko:인공지능",
@@ -6912,27 +8118,45 @@
     "ko:인공지능의 응용",
     "ko:인덱스 (데이터베이스)",
     "ko:인류의 진화",
+    "ko:인류학",
+    "ko:인문지리학",
+    "ko:인민민주주의",
+    "ko:인쇄기",
+    "ko:인스타그램",
     "ko:인식론",
     "ko:인지 과학",
+    "ko:인지심리학",
+    "ko:인지언어학",
     "ko:인터넷",
     "ko:인터넷 밈",
+    "ko:인터넷 사회학",
     "ko:인터넷 프로토콜 스위트",
     "ko:일 (열역학)",
     "ko:일 칸국",
     "ko:일반 상대성이론",
+    "ko:일본의 불교",
     "ko:임상심리학",
     "ko:임진왜란",
+    "ko:자연선택",
+    "ko:자연지리학",
     "ko:자유민주주의",
+    "ko:재료과학",
+    "ko:재생 가능 에너지",
+    "ko:적외선",
     "ko:전두환",
+    "ko:전미 농구 협회",
+    "ko:전시국제법",
     "ko:전자기학",
     "ko:전제 (논리학)",
     "ko:전지의 역사",
     "ko:정보",
     "ko:정조",
+    "ko:정채기 (1962년)",
     "ko:제1차 세계 대전",
     "ko:제4차 산업혁명",
     "ko:제니퍼 다우드나",
     "ko:제조업",
+    "ko:조력 발전",
     "ko:조선",
     "ko:조선민주주의인민공화국",
     "ko:종교 개혁",
@@ -6940,46 +8164,105 @@
     "ko:주기율표의 역사",
     "ko:주체사상",
     "ko:중세",
+    "ko:중앙대학교",
     "ko:증강 현실",
+    "ko:지구",
     "ko:지구과학",
+    "ko:지구의 역사",
+    "ko:지도 배치",
+    "ko:지리학",
+    "ko:지속 가능한 에너지",
+    "ko:지중해 요리",
+    "ko:지질학",
+    "ko:지질학 (생물학)",
+    "ko:지질학의 원리",
+    "ko:지질학자",
     "ko:진화",
     "ko:진화 생태학",
+    "ko:진화생물학",
+    "ko:창조과학",
+    "ko:천문학",
+    "ko:천문학적 고통의 위험",
+    "ko:천체물리학",
     "ko:철학",
     "ko:체 게바라",
+    "ko:체스",
+    "ko:체스 용어 목록",
+    "ko:체스의 역사",
     "ko:촉매",
+    "ko:최고의 요리 비결",
+    "ko:최소제곱법",
+    "ko:축구의 역사",
+    "ko:침강 (해양학)",
+    "ko:카를 슈미트",
     "ko:커널 (컴퓨팅)",
     "ko:컴퓨터",
     "ko:컴퓨터 과학",
     "ko:컴퓨터 보안",
     "ko:컴퓨터의 역사",
+    "ko:콩고 민주 공화국",
     "ko:크레이그 멜로",
+    "ko:크리스티안 하위헌스",
     "ko:클라우드 데이터베이스",
     "ko:클라우드 컴퓨팅",
+    "ko:타워 브리지",
+    "ko:타이포그래피",
     "ko:타지키스탄",
+    "ko:태권도",
+    "ko:태양계를 벗어난 인조물 목록",
+    "ko:태양계의 형성과 진화",
+    "ko:태양년",
     "ko:태양열 조리기",
+    "ko:터보제트",
+    "ko:토목공학",
+    "ko:토목지질학",
     "ko:통계학",
     "ko:통합 생태학",
+    "ko:트랜지스터",
     "ko:특수 상대성이론",
+    "ko:파력 발전",
     "ko:파리 (프랑스)",
     "ko:파이썬",
+    "ko:판 구조론",
+    "ko:패권",
+    "ko:패션 디자인",
+    "ko:펜실베이니아 대학교",
     "ko:편광",
+    "ko:풍경화",
+    "ko:풍력 발전",
     "ko:프랑스",
     "ko:프랑스 혁명",
     "ko:프랑스어",
+    "ko:프랑스의 원자력",
     "ko:프랙털",
     "ko:피지컬 ai",
     "ko:필라테스",
+    "ko:하프",
+    "ko:한국 요리",
+    "ko:한국과학기술원",
     "ko:한국사 연표",
+    "ko:한국어 위키 목록",
     "ko:한국의 역사",
+    "ko:한글전용과 국한문혼용",
+    "ko:한울원자력발전소",
+    "ko:합금",
     "ko:합성생물학",
+    "ko:항공우주공학",
+    "ko:항성",
     "ko:해부학",
     "ko:해석적 수론",
+    "ko:해양학",
+    "ko:해왕성의 위성",
     "ko:핵무기",
+    "ko:행성",
     "ko:허무주의",
+    "ko:허블 우주망원경",
     "ko:헤르츠",
+    "ko:헨트 대학교",
     "ko:혁명",
     "ko:현미경",
     "ko:홀로코스트",
+    "ko:화기",
     "ko:화학",
     "ko:화학 결합",
     "ko:화학 반응",
@@ -6988,7 +8271,13 @@
     "ko:확률",
     "ko:확률론",
     "ko:확장 주기율표",
-    "ko:회로 (신경망)"
+    "ko:환류 (해양학)",
+    "ko:회계",
+    "ko:회로 (신경망)",
+    "ko:회복주의 기독교",
+    "ko:회화의 역사",
+    "ko:히트파이프",
+    "ko:힘 (국제 관계)"
   ],
   "discovered_titles": [
     "en:accounting",
@@ -7151,45 +8440,73 @@
     "en:typography",
     "en:world",
     "en:zoology",
+    "ko:1988년 하계 올림픽",
+    "ko:5·18 광주 민주화 운동",
     "ko:9·11 테러",
     "ko:api",
     "ko:bbc 월드 서비스",
+    "ko:cj그룹",
     "ko:dna",
+    "ko:e스포츠",
+    "ko:fc 바이에른 뮌헨",
+    "ko:fc 서울",
+    "ko:gif",
+    "ko:h.264/mpeg-4 avc",
     "ko:imdb",
+    "ko:kbo 리그",
+    "ko:kf-21 보라매",
     "ko:oci (기업)",
+    "ko:rfid",
+    "ko:sk텔레콤",
+    "ko:xbrl",
     "ko:zeta (운영체제)",
+    "ko:λcdm 모형",
+    "ko:가상화",
     "ko:갈루아 코호몰로지",
+    "ko:갈릴레오 갈릴레이",
     "ko:개념 증명",
     "ko:객체 지향 프로그래밍",
     "ko:건축공학",
+    "ko:건축의 역사",
+    "ko:게임 디자인",
     "ko:게임 이론",
     "ko:경영학",
     "ko:경제",
     "ko:경제학",
     "ko:계산기하학",
     "ko:계산신경과학",
+    "ko:계절",
     "ko:고고학",
     "ko:고대 그리스",
+    "ko:고대 그리스어",
+    "ko:고대 한국어",
     "ko:고대사",
     "ko:고려",
     "ko:고생물학",
     "ko:고전 전자기학",
     "ko:고전역학",
     "ko:고전유전학",
+    "ko:공개 회사",
     "ko:공룡",
     "ko:공성무기",
     "ko:공존윤리학",
     "ko:공중보건의사",
     "ko:과학",
     "ko:과학사",
+    "ko:과학사상사 연표",
+    "ko:과학지식사회학",
     "ko:광학",
+    "ko:교육 기술",
     "ko:교육학",
     "ko:구글",
+    "ko:국가",
     "ko:국민주권",
     "ko:국방혁신 4.0",
+    "ko:국제 개발 연구 대학원",
     "ko:국제 관계",
     "ko:국제 윤리학",
     "ko:국제법",
+    "ko:국제법의 역사",
     "ko:그레고리력",
     "ko:그레이트북스",
     "ko:그리스",
@@ -7198,31 +8515,53 @@
     "ko:금융",
     "ko:기계 학습",
     "ko:기계공학",
+    "ko:기계식 조준기",
+    "ko:기상 점성술",
     "ko:기상학",
+    "ko:기술적 특이점",
     "ko:기억 장치",
+    "ko:기전공학",
     "ko:기하학",
     "ko:기후학",
+    "ko:김종인",
     "ko:나노 기술",
     "ko:나라 목록",
+    "ko:나로우주센터 우주과학관",
+    "ko:나선 은하",
+    "ko:남북통일",
+    "ko:남아메리카",
+    "ko:넓이",
     "ko:네이버 (기업)",
     "ko:노벨상",
+    "ko:노태우",
     "ko:논리학",
     "ko:농구",
     "ko:농업",
+    "ko:농업기상학",
+    "ko:닐스 보어",
+    "ko:다이아몬드",
+    "ko:다중 우주론",
     "ko:단종 (조선)",
     "ko:달",
     "ko:달력",
     "ko:당진시",
+    "ko:대구 fc",
     "ko:대논리학",
     "ko:대수기하학",
     "ko:대수학",
     "ko:대체 역사",
+    "ko:대폭발",
     "ko:대한민국 국무총리",
+    "ko:대한민국 헌법",
     "ko:대한민국의 고등학교 교과목",
+    "ko:대한민국의 고등학교 사회 교과목",
     "ko:대한민국의 역대 고등학교 교과목",
+    "ko:대한민국의 원자력 발전",
     "ko:대한민국의 인터넷 신조어 목록",
     "ko:데이터 모델",
     "ko:데이터베이스",
+    "ko:도상학",
+    "ko:도시",
     "ko:도쿄도",
     "ko:도파관 (전자기학)",
     "ko:독성",
@@ -7233,68 +8572,113 @@
     "ko:두산그룹",
     "ko:등대",
     "ko:디자인",
+    "ko:딜타이 교육학",
     "ko:딥 러닝",
+    "ko:떡볶이",
+    "ko:라디오",
+    "ko:레닌주의",
     "ko:레온하르트 오일러",
     "ko:로마",
     "ko:로마 가톨릭교회",
+    "ko:로버트 훅",
     "ko:로봇",
     "ko:로봇공학",
+    "ko:로체스터 대학교",
     "ko:루이 파스퇴르",
     "ko:르네 데카르트",
+    "ko:르네상스 미술",
     "ko:리처드 도킨스",
+    "ko:마르셀 뒤샹",
+    "ko:마르크 샤갈",
     "ko:마오쩌둥",
     "ko:마일",
+    "ko:말레이시아 항공 370편 실종 사건",
     "ko:메소포타미아",
     "ko:메커니즘",
+    "ko:메타언어학",
     "ko:메타윤리학",
     "ko:면역계",
     "ko:면역학",
     "ko:모놀리식 커널",
     "ko:몽골 제국",
     "ko:무기화학",
+    "ko:문명",
+    "ko:문법",
     "ko:문학",
+    "ko:문화어",
     "ko:물리학",
     "ko:물리학의 분과",
     "ko:물리학의 역사",
     "ko:물리화학",
+    "ko:미국 요리",
+    "ko:미국 항공 우주국",
     "ko:미생물학",
+    "ko:미술",
     "ko:미시경제학",
     "ko:미적분학",
+    "ko:민주주의",
     "ko:밈",
+    "ko:바로크",
     "ko:바버라 매클린톡",
     "ko:반도체",
     "ko:반야심경",
+    "ko:발광 다이오드",
+    "ko:발달심리학",
+    "ko:방어 기제",
     "ko:번역",
     "ko:법학",
+    "ko:법학전문대학원",
     "ko:베이징시",
+    "ko:베텔게우스",
+    "ko:벡터 그래픽스",
+    "ko:변동성 재생 에너지",
     "ko:보안",
     "ko:부산 도시철도",
+    "ko:부정 (언어학)",
     "ko:부피",
     "ko:분류학",
+    "ko:분석심리학",
     "ko:분자생물학",
     "ko:분자유전학",
     "ko:불확정성 원리",
     "ko:블랙박스",
     "ko:블랙홀",
     "ko:블랙홀 열역학",
+    "ko:블랙홀 정보 역설",
+    "ko:블랙홀 증발",
+    "ko:비교교육학",
+    "ko:비교언어학",
+    "ko:비리얼 정리",
     "ko:사이버 보안 연구원",
     "ko:사이버테러리즘",
+    "ko:사이보그",
     "ko:사전",
     "ko:사진",
+    "ko:사회과학",
     "ko:사회생물학",
+    "ko:사회인류학",
     "ko:사회학",
+    "ko:사회학 이론",
     "ko:산업 혁명",
+    "ko:산업공학",
+    "ko:삼진법",
     "ko:상대성이론",
     "ko:생명과학",
     "ko:생물 다양성",
     "ko:생물 분류",
+    "ko:생물다양성 감소",
     "ko:생물학",
     "ko:생물학의 역사",
+    "ko:생성문법",
     "ko:생성적 적대 신경망",
+    "ko:생성형 ai 포르노그래피",
+    "ko:생태 예술",
     "ko:생태학",
     "ko:서양 미술사",
     "ko:서울특별시",
+    "ko:선사 시대",
     "ko:선형대수학",
+    "ko:성서고고학",
     "ko:세계사 (분야)",
     "ko:세계사 연표",
     "ko:세계의 역사",
@@ -7304,36 +8688,55 @@
     "ko:소크라테스",
     "ko:소프트웨어",
     "ko:수도",
+    "ko:수도권 전철",
     "ko:수론",
     "ko:수리물리학",
+    "ko:수문지질학",
+    "ko:수산학",
     "ko:수학",
     "ko:수학사",
     "ko:순환 신경망",
     "ko:스토아 학파",
     "ko:스포츠",
+    "ko:스포츠 심리학",
+    "ko:스포츠 유틸리티 자동차",
     "ko:시",
+    "ko:시간",
     "ko:시공간",
     "ko:시뮬레이션",
+    "ko:시민 사회",
+    "ko:시스템 공학",
+    "ko:시차 (천문학)",
     "ko:식물학",
     "ko:식품 안전",
     "ko:신경계",
     "ko:신경과학",
+    "ko:신약과 싸워라",
+    "ko:실용주의",
     "ko:실존주의",
     "ko:실학",
+    "ko:심리언어학",
     "ko:심리학",
     "ko:아르투어 쇼펜하우어",
     "ko:아리스토텔레스",
+    "ko:아비투스 (사회학)",
     "ko:아시아",
+    "ko:아워홈",
     "ko:아이작 뉴턴",
     "ko:아치볼드 비비언 힐",
+    "ko:아키네이터",
     "ko:악전",
+    "ko:안성시",
     "ko:안톤 차일링거",
     "ko:알고리즘",
     "ko:알렉산더 플레밍",
     "ko:알베르트 아인슈타인",
     "ko:암세포",
+    "ko:암흑물질",
+    "ko:앤트로픽",
     "ko:앨런 튜링",
     "ko:야구",
+    "ko:얀 치홀트",
     "ko:양자 기계 학습",
     "ko:양자 열역학",
     "ko:양자역학",
@@ -7346,48 +8749,75 @@
     "ko:에니그마 기계",
     "ko:에마뉘엘 샤르팡티에",
     "ko:엔트로피",
+    "ko:엘리베이터",
     "ko:여성",
     "ko:여성 사정",
+    "ko:여성주의 고고학",
+    "ko:여성주의 인류학",
     "ko:여성주의 정치 생태학",
+    "ko:여성주의 지리학",
+    "ko:역공학",
     "ko:역사",
+    "ko:역사법학",
+    "ko:역사적 문법적 방법",
     "ko:역학 (물리학)",
     "ko:열역학",
     "ko:열역학 제0법칙",
+    "ko:열차",
     "ko:영상 및 음성 단자",
     "ko:영양학",
     "ko:영어",
+    "ko:영어의 역사",
     "ko:오스만 제국",
+    "ko:오스트리아",
+    "ko:오타루시",
     "ko:올림픽",
     "ko:와이파이",
+    "ko:와해성 기술",
+    "ko:외계 행성",
     "ko:요리",
     "ko:우리 은하",
+    "ko:우주",
+    "ko:우주 거리 사다리",
     "ko:우주 탐사",
     "ko:우주론",
+    "ko:우주선",
+    "ko:우주의 역사",
     "ko:운영체제",
     "ko:운영체제의 역사",
     "ko:원자력 발전소",
+    "ko:원정 적층제조",
     "ko:웨이백 머신",
     "ko:위키",
     "ko:윌리엄 헌터 (해부학자)",
     "ko:유기 화합물",
     "ko:유기화학",
     "ko:유럽의 역사",
+    "ko:유신 체제",
     "ko:유신진화론",
     "ko:유전학",
     "ko:유전학의 역사",
     "ko:유체동역학",
     "ko:유튜브",
     "ko:유학 (학문)",
+    "ko:유한 상태 기계",
     "ko:윤리학",
+    "ko:은하",
     "ko:음악",
     "ko:음향학",
     "ko:응급의학",
     "ko:응용생태학",
     "ko:응용수학",
+    "ko:응용인류학",
+    "ko:의미론",
     "ko:의학",
     "ko:이론물리학",
     "ko:이병도",
+    "ko:이스라엘-팔레스타인 분쟁",
     "ko:이승만",
+    "ko:이익 (경제학)",
+    "ko:이집트",
+    "ko:이토 히로부미",
     "ko:이화학당",
     "ko:인공 신경망",
     "ko:인공지능",
@@ -7397,27 +8827,40 @@
     "ko:인덱스 (데이터베이스)",
     "ko:인류의 진화",
     "ko:인류학",
+    "ko:인문지리학",
+    "ko:인민민주주의",
+    "ko:인쇄기",
+    "ko:인스타그램",
     "ko:인식론",
     "ko:인지 과학",
+    "ko:인지심리학",
+    "ko:인지언어학",
     "ko:인터넷",
     "ko:인터넷 밈",
+    "ko:인터넷 사회학",
     "ko:인터넷 프로토콜 스위트",
     "ko:인플레이션",
     "ko:일 (열역학)",
     "ko:일 칸국",
     "ko:일리노이 대학교 어배너-섐페인",
     "ko:일반 상대성이론",
+    "ko:일본의 불교",
     "ko:임상심리학",
     "ko:임진왜란",
     "ko:입자물리학",
     "ko:자료 구조",
+    "ko:자연선택",
+    "ko:자연지리학",
     "ko:자유민주주의",
     "ko:재료과학",
     "ko:재생 가능 에너지",
     "ko:재즈",
     "ko:저장성",
+    "ko:적외선",
     "ko:전기전자공학자협회",
     "ko:전두환",
+    "ko:전미 농구 협회",
+    "ko:전시국제법",
     "ko:전염병",
     "ko:전자기학",
     "ko:전제 (논리학)",
@@ -7425,12 +8868,14 @@
     "ko:정보",
     "ko:정보 이론",
     "ko:정조",
+    "ko:정채기 (1962년)",
     "ko:정치철학",
     "ko:제1차 세계 대전",
     "ko:제4차 산업혁명",
     "ko:제니퍼 다우드나",
     "ko:제임스 조이스",
     "ko:제조업",
+    "ko:조력 발전",
     "ko:조선",
     "ko:조선민주주의인민공화국",
     "ko:종교 개혁",
@@ -7440,63 +8885,116 @@
     "ko:주시경",
     "ko:주체사상",
     "ko:중세",
+    "ko:중앙대학교",
     "ko:증강 현실",
+    "ko:지구",
     "ko:지구과학",
+    "ko:지구의 역사",
+    "ko:지도 배치",
     "ko:지리학",
+    "ko:지속 가능한 에너지",
+    "ko:지중해 요리",
     "ko:지질 시대",
+    "ko:지질학",
+    "ko:지질학 (생물학)",
+    "ko:지질학의 원리",
+    "ko:지질학자",
     "ko:진화",
     "ko:진화 생태학",
+    "ko:진화생물학",
+    "ko:창조과학",
     "ko:천문학",
+    "ko:천문학적 고통의 위험",
+    "ko:천체물리학",
     "ko:철학",
     "ko:체 게바라",
     "ko:체스",
+    "ko:체스 용어 목록",
+    "ko:체스의 역사",
     "ko:촉매",
+    "ko:최고의 요리 비결",
+    "ko:최소제곱법",
     "ko:축구",
+    "ko:축구의 역사",
+    "ko:침강 (해양학)",
+    "ko:카를 슈미트",
     "ko:카타르",
     "ko:커널 (컴퓨팅)",
     "ko:컴퓨터",
     "ko:컴퓨터 과학",
     "ko:컴퓨터 보안",
     "ko:컴퓨터의 역사",
+    "ko:콩고 민주 공화국",
     "ko:크레이그 멜로",
+    "ko:크리스티안 하위헌스",
     "ko:클라우드 데이터베이스",
     "ko:클라우드 컴퓨팅",
     "ko:클래식",
     "ko:클레오파트라",
+    "ko:타워 브리지",
     "ko:타이포그래피",
     "ko:타지키스탄",
+    "ko:태권도",
     "ko:태양계",
+    "ko:태양계를 벗어난 인조물 목록",
+    "ko:태양계의 형성과 진화",
+    "ko:태양년",
     "ko:태양열 조리기",
+    "ko:터보제트",
+    "ko:토목공학",
+    "ko:토목지질학",
     "ko:통계학",
     "ko:통합 생태학",
     "ko:통화",
+    "ko:트랜지스터",
     "ko:특수 상대성이론",
+    "ko:파력 발전",
     "ko:파리 (프랑스)",
     "ko:파이썬",
+    "ko:판 구조론",
+    "ko:패권",
+    "ko:패션 디자인",
+    "ko:펜실베이니아 대학교",
     "ko:편광",
     "ko:폴 세잔",
+    "ko:풍경화",
+    "ko:풍력 발전",
     "ko:프랑스",
     "ko:프랑스 혁명",
     "ko:프랑스어",
+    "ko:프랑스의 원자력",
     "ko:프랙털",
     "ko:피지컬 ai",
     "ko:필라테스",
+    "ko:하프",
+    "ko:한국 요리",
+    "ko:한국과학기술원",
     "ko:한국사 연표",
     "ko:한국어",
+    "ko:한국어 위키 목록",
     "ko:한국의 역사",
+    "ko:한글전용과 국한문혼용",
+    "ko:한울원자력발전소",
     "ko:한의학",
+    "ko:합금",
     "ko:합성생물학",
+    "ko:항공우주공학",
     "ko:항성",
     "ko:해부학",
     "ko:해석적 수론",
     "ko:해양학",
+    "ko:해왕성의 위성",
     "ko:핵무기",
+    "ko:행성",
     "ko:허무주의",
+    "ko:허블 우주망원경",
     "ko:허진호",
     "ko:헤르츠",
+    "ko:헨트 대학교",
     "ko:혁명",
     "ko:현미경",
     "ko:홀로코스트",
+    "ko:화기",
     "ko:화석연료",
     "ko:화학",
     "ko:화학 결합",
@@ -7507,11 +9005,17 @@
     "ko:확률론",
     "ko:확장 주기율표",
     "ko:환경과학",
-    "ko:회로 (신경망)"
+    "ko:환류 (해양학)",
+    "ko:회계",
+    "ko:회로 (신경망)",
+    "ko:회복주의 기독교",
+    "ko:회화의 역사",
+    "ko:히트파이프",
+    "ko:힘 (국제 관계)"
   ],
-  "updated_at": "2026-10-16T16:24:59.717055+00:00",
-  "new_pages": 81,
-  "processed_queries": 265,
-  "pending_queries": 1534,
-  "errors": 35
+  "updated_at": "2026-12-14T07:24:10.593907+00:00",
+  "new_pages": 87,
+  "processed_queries": 247,
+  "pending_queries": 1732,
+  "errors": 53
 }
